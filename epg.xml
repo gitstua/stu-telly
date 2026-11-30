@@ -31,26 +31,6 @@
     <lcn>24</lcn>
     <icon src="https://i.mjh.nz/.images/abc-news.png" />
   </channel>
-  <programme start="20261130010000 +0000" stop="20261130020000 +0000" channel="mjh-abc-act">
-    <title>ABC News At Noon</title>
-    <sub-title>Monday 30 November 2026</sub-title>
-    <desc>The leading news at lunchtime. Ros Childs brings you the day's top stories and the latest news as it unfolds, with reporters in the community across Australia and around the world reporting on the issues that matter to you.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/52a56d42b326025bbce9/image" />
-    <episode-num system="SxxExx">S2026E238</episode-num>
-    <episode-num system="xmltv_ns">2025.237.</episode-num>
-    <episode-num system="original-air-date">2026-11-30</episode-num>
-  </programme>
-  <programme start="20261130020000 +0000" stop="20261130030000 +0000" channel="mjh-abc-act">
-    <title>Landline</title>
-    <sub-title>Episode 42 of Season 2026</sub-title>
-    <desc>The grain industry's costly battle against herbicide resistance; The remarkable growth of feedlots in Australia; the unique school musical for students from the bush; and the long-range weather outlook. (Final for 2026)</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/b574509c20385cf96007/image" />
-    <episode-num system="SxxExx">S2026E42</episode-num>
-    <episode-num system="xmltv_ns">2025.41.</episode-num>
-    <episode-num system="original-air-date">2026-11-30</episode-num>
-  </programme>
   <programme start="20261130030000 +0000" stop="20261130033000 +0000" channel="mjh-abc-act">
     <title>Back Roads</title>
     <sub-title>Clunes, VIC</sub-title>
@@ -2358,19 +2338,6 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261130010000 +0000" stop="20261130030000 +0000" channel="mjh-channel-9-nsw">
-    <title>A Remarkable Place To Die</title>
-    <sub-title>Law and Lore</sub-title>
-    <desc>Realising that chilling, direct threats are closing in on her, Anais has to stay a step ahead. Concurrently, the whanau is called to investigate the strange death of a local youth mentor.</desc>
-    <category>Drama</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/63382289519089bfcd44/image" />
-    <episode-num system="SxxExx">S2026E03</episode-num>
-    <episode-num system="xmltv_ns">2025.2.</episode-num>
-    <episode-num system="original-air-date">2026-11-30</episode-num>
-    <rating>
-      <value>M</value>
-    </rating>
-  </programme>
   <programme start="20261130030000 +0000" stop="20261130040000 +0000" channel="mjh-channel-9-nsw">
     <title>Pointless</title>
     <sub-title>Episode 35</sub-title>
@@ -2492,7 +2459,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261130132500 +0000" stop="20261130143700 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261130132500 +0000" stop="20261130142500 +0000" channel="mjh-channel-9-nsw">
     <title>Tipping Point</title>
     <sub-title>Episode 47 of Season 12</sub-title>
     <desc>Hosted by Ben Shepherd, three players are pit against a mesmerising machine. There are mystery prizes and a jaw-dropping jackpot up for grabs for any player with the skill and strategy to see off their human rivals and conquer the machine.</desc>
@@ -2503,6 +2470,19 @@
     <episode-num system="original-air-date">2026-11-30</episode-num>
     <rating>
       <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261130142500 +0000" stop="20261130143700 +0000" channel="mjh-channel-9-nsw">
+    <title>Explore TV</title>
+    <sub-title>Hamilton Gardens</sub-title>
+    <desc>Journey with Trevor and friends as they explore New Zealand's top experiences and food destinations.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/af4cbfb9f96f07e5fb30/image" />
+    <episode-num system="SxxExx">S02E17</episode-num>
+    <episode-num system="xmltv_ns">1.16.</episode-num>
+    <episode-num system="original-air-date">2026-11-30</episode-num>
+    <rating>
+      <value>G</value>
     </rating>
   </programme>
   <programme start="20261130143700 +0000" stop="20261130150600 +0000" channel="mjh-channel-9-nsw">
@@ -3291,7 +3271,7 @@
   </programme>
   <programme start="20261203083000 +0000" stop="20261203093000 +0000" channel="mjh-channel-9-nsw">
     <title>Great Getaways</title>
-    <sub-title>Episode 2 of Season 2026</sub-title>
+    <sub-title>Episode 2</sub-title>
     <desc>This week on Great Getaways; taking a culinary tour of Athens, powering up at Super Nintendo World at Universal Studios, recharging at a yoga retreat in Far North Queensland plus exploring Antarctica.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/d457206c7eb8fce394dd/image" />
@@ -3876,7 +3856,7 @@
   </programme>
   <programme start="20261205134000 +0000" stop="20261205143000 +0000" channel="mjh-channel-9-nsw">
     <title>Great Getaways</title>
-    <sub-title>Episode 2 of Season 2026</sub-title>
+    <sub-title>Episode 2</sub-title>
     <desc>This week on Great Getaways; taking a culinary tour of Athens, powering up at Super Nintendo World at Universal Studios, recharging at a yoga retreat in Far North Queensland plus exploring Antarctica.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/d457206c7eb8fce394dd/image" />
@@ -4339,45 +4319,6 @@
     <episode-num system="SxxExx">S2026E07</episode-num>
     <episode-num system="xmltv_ns">2025.6.</episode-num>
     <episode-num system="original-air-date">2026-12-06</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130010000 +0000" stop="20261130014715 +0000" channel="mjh-seven-syd">
-    <title>Blankety Blank</title>
-    <sub-title>Episode 4</sub-title>
-    <desc>The celebrities joining Bradley Walsh include Joe Marler, Sue Perkins and Trevor Nelson.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/c5389b7f8fcb08006e52/image" />
-    <episode-num system="SxxExx">S05E04</episode-num>
-    <episode-num system="xmltv_ns">4.3.</episode-num>
-    <episode-num system="original-air-date">2026-11-30</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130014715 +0000" stop="20261130023910 +0000" channel="mjh-seven-syd">
-    <title>Blankety Blank</title>
-    <sub-title>Episode 5</sub-title>
-    <desc>With Judy Murray, Shappi Khorsandi, Rob Beckett, Ellie Taylor and Peter Andre.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/c5389b7f8fcb08006e52/image" />
-    <episode-num system="SxxExx">S01E05</episode-num>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-    <episode-num system="original-air-date">2026-11-30</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130023910 +0000" stop="20261130030115 +0000" channel="mjh-seven-syd">
-    <title>Motorbike Cops</title>
-    <sub-title>Episode 5</sub-title>
-    <desc>A hijacked red Hyundai leads the guys on a hunt; after a successful celebrity escort and attending to a major road rage dispute, Rob ends the shift with some sound marriage advice to a young lead foot.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/5018625ec45ea5cb80fa/image" />
-    <episode-num system="SxxExx">S01E05</episode-num>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-    <episode-num system="original-air-date">2026-11-30</episode-num>
     <rating>
       <value>PG</value>
     </rating>
@@ -6055,43 +5996,7 @@ tech guru Douglas Prescott.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261130010000 +0000" stop="20261130013000 +0000" channel="mjh-10-nsw">
-    <title>Farm to Fork</title>
-    <sub-title>Episode 21</sub-title>
-    <desc>Chefs travel across Australia seeking fresh local produce to create inspiring home recipes.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/4ffaa063faca3297c1a2/image" />
-    <episode-num system="SxxExx">S08E21</episode-num>
-    <episode-num system="xmltv_ns">7.20.</episode-num>
-    <episode-num system="original-air-date">2026-11-30</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme start="20261130013000 +0000" stop="20261130020000 +0000" channel="mjh-10-nsw">
-    <title>Millionaire Hot Seat</title>
-    <sub-title>Episode 110</sub-title>
-    <desc>This episode features charity hiker Oula, dogminder Brian and mum of three Janet, who are amongst the six hopefuls competing for one million dollars.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/f348f0a2ee0f071db799/image" />
-    <episode-num system="SxxExx">S16E110</episode-num>
-    <episode-num system="xmltv_ns">15.109.</episode-num>
-    <episode-num system="original-air-date">2026-11-30</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130020000 +0000" stop="20261130030000 +0000" channel="mjh-10-nsw">
-    <title>10 News: Lunchtime</title>
-    <sub-title>Monday 30 November 2026</sub-title>
-    <desc>Comprehensive coverage of local, national and international news. Plus, all the latest sport and weather.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/de75598e9717b3fa4d9a/image" />
-    <episode-num system="SxxExx">S2026E231</episode-num>
-    <episode-num system="xmltv_ns">2025.230.</episode-num>
-    <episode-num system="original-air-date">2026-11-30</episode-num>
-  </programme>
-  <programme start="20261130030000 +0000" stop="20261130033000 +0000" channel="mjh-10-nsw">
+  <programme start="20261130030000 +0000" stop="20261130033013 +0000" channel="mjh-10-nsw">
     <title>Deal Or No Deal</title>
     <sub-title>Episode 66</sub-title>
     <desc>Chanel Samo is a sweet hearted vet who wanted to win money to travel the world watching F1.  Will she beat The Banker?</desc>
@@ -6104,7 +6009,7 @@ tech guru Douglas Prescott.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261130033000 +0000" stop="20261130043000 +0000" channel="mjh-10-nsw">
+  <programme start="20261130033013 +0000" stop="20261130042948 +0000" channel="mjh-10-nsw">
     <title>The Finish Line</title>
     <sub-title>Episode 1</sub-title>
     <desc>Roman Kemp returns to host the quiz show with sidekick Sarah Greene - contestants race in moving podiums across the studio floor. Correct answers get the players moving, wrong answers will stop them.</desc>
@@ -6117,7 +6022,7 @@ tech guru Douglas Prescott.</desc>
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261130043000 +0000" stop="20261130053000 +0000" channel="mjh-10-nsw">
+  <programme start="20261130042948 +0000" stop="20261130053129 +0000" channel="mjh-10-nsw">
     <title>Lingo</title>
     <sub-title>Episode 34</sub-title>
     <desc>A quiz in which three pairs of contestants go head-to-head, using their powers of deduction quickly to work out the words that appear in the Lingo grids and puzzle-words.</desc>
@@ -6130,7 +6035,7 @@ tech guru Douglas Prescott.</desc>
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261130053000 +0000" stop="20261130060000 +0000" channel="mjh-10-nsw">
+  <programme start="20261130053129 +0000" stop="20261130060000 +0000" channel="mjh-10-nsw">
     <title>The Bold and the Beautiful</title>
     <sub-title>Episode 9913</sub-title>
     <desc>Electra digs for answers as questions continue to mount. Katie makes a pivotal decision about her future with Bill.</desc>
@@ -6153,7 +6058,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">2025.237.</episode-num>
     <episode-num system="original-air-date">2026-11-30</episode-num>
   </programme>
-  <programme start="20261130073000 +0000" stop="20261130080000 +0000" channel="mjh-10-nsw">
+  <programme start="20261130073000 +0000" stop="20261130080046 +0000" channel="mjh-10-nsw">
     <title>Deal Or No Deal</title>
     <sub-title>Episode 89 of Season 3</sub-title>
     <desc>Adam Parker wants the Australian Dream - a pool for the backyard. Can he keep his head above water as The Banker tries to sink his dreams.</desc>
@@ -6166,7 +6071,7 @@ tech guru Douglas Prescott.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261130080000 +0000" stop="20261130083000 +0000" channel="mjh-10-nsw">
+  <programme start="20261130080046 +0000" stop="20261130083029 +0000" channel="mjh-10-nsw">
     <title>Millionaire Hot Seat</title>
     <sub-title>Episode 152</sub-title>
     <desc>Six players battle it out for a chance to answer the million-dollar question. Among them. New South Welshmen Mala, tour guide Lynne, and decorative teaspoon lover Ethan.</desc>
@@ -6179,7 +6084,7 @@ tech guru Douglas Prescott.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261130083000 +0000" stop="20261130094000 +0000" channel="mjh-10-nsw">
+  <programme start="20261130083029 +0000" stop="20261130094019 +0000" channel="mjh-10-nsw">
     <title>Big Brother</title>
     <sub-title>Episode 31</sub-title>
     <desc>Housemates compete to win $250,000, under Big Brother's constant watchful eye.</desc>
@@ -6189,7 +6094,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">16.30.</episode-num>
     <episode-num system="original-air-date">2026-11-30</episode-num>
   </programme>
-  <programme start="20261130094000 +0000" stop="20261130104000 +0000" channel="mjh-10-nsw">
+  <programme start="20261130094019 +0000" stop="20261130104529 +0000" channel="mjh-10-nsw">
     <title>Sam Pang Tonight</title>
     <sub-title>Episode 7</sub-title>
     <desc>A weekly Tonight show hosted by Sam Pang. Featuring a monologue roasting the news of the week, a mix of local and international guests, and plenty of Sam's friends from across the comedy world.</desc>
@@ -6202,7 +6107,7 @@ tech guru Douglas Prescott.</desc>
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261130104000 +0000" stop="20261130114000 +0000" channel="mjh-10-nsw">
+  <programme start="20261130104529 +0000" stop="20261130114015 +0000" channel="mjh-10-nsw">
     <title>10's Late News</title>
     <sub-title>Monday 30 November 2026</sub-title>
     <desc>Comprehensive coverage of local, national and international news. Plus, all the latest sport and weather.</desc>
@@ -6212,7 +6117,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">2025.230.</episode-num>
     <episode-num system="original-air-date">2026-11-30</episode-num>
   </programme>
-  <programme start="20261130114000 +0000" stop="20261130123000 +0000" channel="mjh-10-nsw">
+  <programme start="20261130114015 +0000" stop="20261130123709 +0000" channel="mjh-10-nsw">
     <title>Australian True Crime With Meshel Laurie</title>
     <sub-title>Michael Adams - The Goldfields Murders Of 1926</sub-title>
     <desc>Michael Adams unpacks the 1926 murders of two WA detectives investigating gold thieves near Kalgoorlie, sparking one of Australia's biggest manhunts.</desc>
@@ -6225,7 +6130,7 @@ tech guru Douglas Prescott.</desc>
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261130123000 +0000" stop="20261130130000 +0000" channel="mjh-10-nsw">
+  <programme start="20261130123709 +0000" stop="20261130130000 +0000" channel="mjh-10-nsw">
     <title>Two And A Half Men</title>
     <sub-title>I Changed My Mind About The Milk</sub-title>
     <desc>Walden weighs his options after his elaborate marriage proposal featuring fireworks and Michael Bolton fails.</desc>
@@ -8258,7 +8163,7 @@ tech guru Douglas Prescott.</desc>
   </programme>
   <programme start="20261205073000 +0000" stop="20261205083000 +0000" channel="mjh-10-nsw">
     <title>Healthy, Wealthy &amp; Wise</title>
-    <sub-title>Episode 4 of Season 2026</sub-title>
+    <sub-title>Episode 4</sub-title>
     <desc>The team show how to live the good life on a budget. Tradie Aimee brings an affordable high-end luxury hotel look to a home renovation. Money expert Rachel helps cut household running costs.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/9c767a3b709da7553d29/image" />
@@ -8533,7 +8438,7 @@ tech guru Douglas Prescott.</desc>
   </programme>
   <programme start="20261206000000 +0000" stop="20261206010000 +0000" channel="mjh-10-nsw">
     <title>Healthy, Wealthy &amp; Wise</title>
-    <sub-title>Episode 4 of Season 2026</sub-title>
+    <sub-title>Episode 4</sub-title>
     <desc>The team show how to live the good life on a budget. Tradie Aimee brings an affordable high-end luxury hotel look to a home renovation. Money expert Rachel helps cut household running costs.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/9c767a3b709da7553d29/image" />
@@ -8949,68 +8854,6 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">16.34.</episode-num>
     <episode-num system="original-air-date">2026-12-06</episode-num>
   </programme>
-  <programme start="20261130002000 +0000" stop="20261130011000 +0000" channel="mjh-sbs-sbst">
-    <title>Susan Calman's Grand Day Out</title>
-    <sub-title>Jane Austen Country</sub-title>
-    <desc>Susan Calman explores Hampshire, uncovering naval history, literary heritage and country traditions. From HMS Victory to Jane Austen's home and Highclere Castle, she discovers the county's rich past.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/8ae4a0b1dc3adf929fa8/image" />
-    <episode-num system="SxxExx">S04E08</episode-num>
-    <episode-num system="xmltv_ns">3.7.</episode-num>
-    <episode-num system="original-air-date">2026-11-30</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme start="20261130011000 +0000" stop="20261130013000 +0000" channel="mjh-sbs-sbst">
-    <title>BBC News At Ten</title>
-    <sub-title>Monday 30 November 2026</sub-title>
-    <desc>The latest national and international news stories from the BBC News team from London, UK, in English.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/973de3d3d31e29cbf584/image" />
-    <episode-num system="SxxExx">S2026E1130</episode-num>
-    <episode-num system="xmltv_ns">2025.1129.</episode-num>
-    <episode-num system="original-air-date">2026-11-30</episode-num>
-  </programme>
-  <programme start="20261130013000 +0000" stop="20261130020000 +0000" channel="mjh-sbs-sbst">
-    <title>France 24 International SBS Midday</title>
-    <sub-title>Monday 30 November 2026</sub-title>
-    <desc>International news and current affairs television from Paris, offering a French perspective on world events, in English.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/55d581c14d6ff3a3bb9c/image" />
-    <episode-num system="SxxExx">S2026E1130</episode-num>
-    <episode-num system="xmltv_ns">2025.1129.</episode-num>
-    <episode-num system="original-air-date">2026-11-30</episode-num>
-  </programme>
-  <programme start="20261130020000 +0000" stop="20261130023000 +0000" channel="mjh-sbs-sbst">
-    <title>Compass Points from PBS News</title>
-    <sub-title>Monday 30 November 2026</sub-title>
-    <desc>Join PBS News Hour's Nick Schifrin and leading experts as they analyse prominent international affairs topics and their impact on America today.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e1d125b300b8c1be8f1d/image" />
-    <episode-num system="SxxExx">S2026E1130</episode-num>
-    <episode-num system="xmltv_ns">2025.1129.</episode-num>
-    <episode-num system="original-air-date">2026-11-30</episode-num>
-  </programme>
-  <programme start="20261130023000 +0000" stop="20261130030000 +0000" channel="mjh-sbs-sbst">
-    <title>Al Jazeera News Second Edition</title>
-    <sub-title>Monday 30 November 2026</sub-title>
-    <desc>In-depth global news from Al Jazeera Satellite Network, Doha, Qatar, in English.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/8ecdb09359a8be5cb834/image" />
-    <episode-num system="SxxExx">S2026E1130</episode-num>
-    <episode-num system="xmltv_ns">2025.1129.</episode-num>
-    <episode-num system="original-air-date">2026-11-30</episode-num>
-  </programme>
-  <programme start="20261130030000 +0000" stop="20261130030500 +0000" channel="mjh-sbs-sbst">
-    <title>Deus Ex Machina</title>
-    <desc>A mother's belief in her disabled child is challenged by social attitudes and professional opinion.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/8ad467a616ad89b2487e/image" />
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
   <programme start="20261130030500 +0000" stop="20261130040500 +0000" channel="mjh-sbs-sbst">
     <title>Flying Hands</title>
     <desc>There are people who don't accept the idea of a lost fight. This is the story of Aniqa Bano, a woman who learnt how to listen to the silence.</desc>
@@ -9317,7 +9160,7 @@ tech guru Douglas Prescott.</desc>
   </programme>
   <programme start="20261130221500 +0000" stop="20261130224500 +0000" channel="mjh-sbs-sbst">
     <title>Postcards From</title>
-    <sub-title>Postcards From Yellowknife</sub-title>
+    <sub-title>Yellowknife</sub-title>
     <desc>Big adventure awaits in Yellowknife, home to the elusive Northern Lights. Join host Therese Estacion as she learns the ways of the North from locals.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/9eafb3595325092302cd/image" />
@@ -9724,7 +9567,7 @@ tech guru Douglas Prescott.</desc>
   </programme>
   <programme start="20261201223500 +0000" stop="20261201230500 +0000" channel="mjh-sbs-sbst">
     <title>Postcards From</title>
-    <sub-title>Postcards From Toronto</sub-title>
+    <sub-title>Toronto</sub-title>
     <desc>What are the travel secrets of the 6ix, Canada's big and bold metropolis of Toronto?</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/9eafb3595325092302cd/image" />
@@ -10127,7 +9970,7 @@ tech guru Douglas Prescott.</desc>
   </programme>
   <programme start="20261202221000 +0000" stop="20261202224000 +0000" channel="mjh-sbs-sbst">
     <title>Postcards From</title>
-    <sub-title>Postcards From Lunenburg</sub-title>
+    <sub-title>Lunenburg</sub-title>
     <desc>Travel back in time in the maritime town of Lunenburg, where local ingenuity is keeping old traditions alive and thriving.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/9eafb3595325092302cd/image" />
@@ -10548,7 +10391,7 @@ tech guru Douglas Prescott.</desc>
   </programme>
   <programme start="20261203224500 +0000" stop="20261203231500 +0000" channel="mjh-sbs-sbst">
     <title>Postcards From</title>
-    <sub-title>Postcards From Dawson City</sub-title>
+    <sub-title>Dawson City</sub-title>
     <desc>Who are the new adventurists of Dawson City, once the heart of the Klondike Gold Rush? Our host Christa Couture travels to this remote haven tucked into the wilds of Canada's Yukon.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/9eafb3595325092302cd/image" />
@@ -11680,16 +11523,6 @@ tech guru Douglas Prescott.</desc>
     <rating>
       <value>PG</value>
     </rating>
-  </programme>
-  <programme start="20261130010000 +0000" stop="20261130020000 +0000" channel="mjh-abc-news">
-    <title>ABC News At Noon</title>
-    <sub-title>Monday 30 November 2026</sub-title>
-    <desc>The leading news at lunchtime. Ros Childs brings you the day's top stories and the latest news as it unfolds, with reporters in the community across Australia and around the world reporting on the issues that matter to you.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/52a56d42b326025bbce9/image" />
-    <episode-num system="SxxExx">S2026E238</episode-num>
-    <episode-num system="xmltv_ns">2025.237.</episode-num>
-    <episode-num system="original-air-date">2026-11-30</episode-num>
   </programme>
   <programme start="20261130020000 +0000" stop="20261130040000 +0000" channel="mjh-abc-news">
     <title>ABC News Day</title>
