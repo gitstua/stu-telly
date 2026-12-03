@@ -31,29 +31,6 @@
     <lcn>24</lcn>
     <icon src="https://i.mjh.nz/.images/abc-news.png" />
   </channel>
-  <programme start="20261203010000 +0000" stop="20261203020000 +0000" channel="mjh-abc-act">
-    <title>ABC News At Noon</title>
-    <sub-title>Thursday 3 December 2026</sub-title>
-    <desc>The leading news at lunchtime. Ros Childs brings you the day's top stories and the latest news as it unfolds, with reporters in the community across Australia and around the world reporting on the issues that matter to you.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/52a56d42b326025bbce9/image" />
-    <episode-num system="SxxExx">S2026E241</episode-num>
-    <episode-num system="xmltv_ns">2025.240.</episode-num>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203020000 +0000" stop="20261203030000 +0000" channel="mjh-abc-act">
-    <title>Ages Of Ice</title>
-    <sub-title>Polar Seas</sub-title>
-    <desc>The polar seas are one of Earth's great superpowers, helping to steady the planet's climate, storing carbon, driving ocean currents and sustaining vast ecosystems. But polar oceans are getting warmer. Sea ice is disappearing.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/a379348fefc2540c2af4/image" />
-    <episode-num system="SxxExx">S01E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-  </programme>
   <programme start="20261203030000 +0000" stop="20261203033000 +0000" channel="mjh-abc-act">
     <title>Back Roads</title>
     <sub-title>Show Town, QLD</sub-title>
@@ -1976,7 +1953,7 @@
     <episode-num system="original-air-date">2026-12-09</episode-num>
   </programme>
   <programme start="20261209020000 +0000" stop="20261209030000 +0000" channel="mjh-abc-act">
-    <title>The Tesla Files</title>
+    <title>The Search For The Tesla Files</title>
     <desc>This remarkable documentary tells the story of Professor Jenny Hocking, the historian who took on the Australian Government and HM Queen Elizabeth II in a landmark legal battle - and won.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/8600871bcf85323edf96/image" />
@@ -2468,7 +2445,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261203133200 +0000" stop="20261203143700 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261203133200 +0000" stop="20261203143100 +0000" channel="mjh-channel-9-nsw">
     <title>Pointless</title>
     <sub-title>Episode 38</sub-title>
     <desc>Gethin Jones joins Alexander Armstrong and eight contestants vying for a Pointless trophy.</desc>
@@ -2479,6 +2456,19 @@
     <episode-num system="original-air-date">2026-12-03</episode-num>
     <rating>
       <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261203143100 +0000" stop="20261203143700 +0000" channel="mjh-channel-9-nsw">
+    <title>Explore TV</title>
+    <sub-title>Te Puia</sub-title>
+    <desc>Journey with Trevor and friends as they explore Te Puia.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/af4cbfb9f96f07e5fb30/image" />
+    <episode-num system="SxxExx">S02E09</episode-num>
+    <episode-num system="xmltv_ns">1.8.</episode-num>
+    <episode-num system="original-air-date">2026-12-03</episode-num>
+    <rating>
+      <value>G</value>
     </rating>
   </programme>
   <programme start="20261203143700 +0000" stop="20261203150600 +0000" channel="mjh-channel-9-nsw">
@@ -2579,7 +2569,7 @@
     <episode-num system="xmltv_ns">2025.241.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203182900 +0000" stop="20261203220000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261203182900 +0000" stop="20261203190000 +0000" channel="mjh-channel-9-nsw">
     <title>Today</title>
     <sub-title>Friday 4 December 2026</sub-title>
     <desc>Join Sylvia Jeffreys and Tom Steinfort along with the TODAY team as they bring you the latest in news, current affairs, sports, politics, entertainment, fashion, health and lifestyle.</desc>
@@ -2588,6 +2578,12 @@
     <episode-num system="SxxExx">S2026E242</episode-num>
     <episode-num system="xmltv_ns">2025.241.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
+  </programme>
+  <programme start="20261203190000 +0000" stop="20261203220000 +0000" channel="mjh-channel-9-nsw">
+    <title>Today</title>
+    <desc>NBC's flagship morning news and lifestyle program delivering the latest breaking international news, live interviews with newsmakers, celebrity features, lifestyle trends, and outdoor musical performances from Rockefeller Plaza.</desc>
+    <category>News</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/803b202839e4ebdaf59d/image" />
   </programme>
   <programme start="20261203220000 +0000" stop="20261204003000 +0000" channel="mjh-channel-9-nsw">
     <title>Today Extra Summer</title>
@@ -2635,7 +2631,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204050000 +0000" stop="20261204055700 +0000" channel="mjh-channel-9-nsw">
     <title>9News Afternoon</title>
     <sub-title>Friday 4 December 2026</sub-title>
     <desc>9News Afternoon, live and local with the latest news across Australia and around the world including sport and weather.</desc>
@@ -2645,7 +2641,7 @@
     <episode-num system="xmltv_ns">2025.241.</episode-num>
     <episode-num system="original-air-date">2026-12-04</episode-num>
   </programme>
-  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204055700 +0000" stop="20261204065900 +0000" channel="mjh-channel-9-nsw">
     <title>Tipping Point Australia</title>
     <sub-title>Episode 68</sub-title>
     <desc>Tipping Point Australia will push contestants' luck to the very edge. Three contestants will go head to head against the mesmerising machine with one lucky contestant playing for the Jackpot. Hosted by Todd Woodbridge.</desc>
@@ -2658,7 +2654,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261204070000 +0000" stop="20261204080000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204065900 +0000" stop="20261204080000 +0000" channel="mjh-channel-9-nsw">
     <title>9News</title>
     <sub-title>Friday 4 December 2026</sub-title>
     <desc>Join 9News for the latest in news and events that affect you in your local city, as well as news from across Australia and the world.</desc>
@@ -2668,7 +2664,7 @@
     <episode-num system="xmltv_ns">2025.241.</episode-num>
     <episode-num system="original-air-date">2026-12-04</episode-num>
   </programme>
-  <programme start="20261204080000 +0000" stop="20261204083000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204080000 +0000" stop="20261204083100 +0000" channel="mjh-channel-9-nsw">
     <title>A Current Affair</title>
     <sub-title>Friday 4 December 2026</sub-title>
     <desc>A Current Affair covers the realms of politics, crime, human rights, science, technology, celebrities and entertainment - all investigated by a dedicated team.</desc>
@@ -2678,7 +2674,7 @@
     <episode-num system="xmltv_ns">2025.241.</episode-num>
     <episode-num system="original-air-date">2026-12-04</episode-num>
   </programme>
-  <programme start="20261204083000 +0000" stop="20261204093000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204083100 +0000" stop="20261204093200 +0000" channel="mjh-channel-9-nsw">
     <title>For the Love of Pets</title>
     <sub-title>Episode 4 of Season 3</sub-title>
     <desc>RSPCA Queensland prepares a blind puppy for adoption and monitors a kitten's failing sight, while the QVS team treats a beagle undergoing severe anaphylaxis alongside three accident-prone dogs.</desc>
@@ -2691,7 +2687,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261204093000 +0000" stop="20261204122000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204093200 +0000" stop="20261204122800 +0000" channel="mjh-channel-9-nsw">
     <title>Avengers: Infinity War</title>
     <desc>As Thanos collects the Infinity Stones, The Avengers and their allies must be willing to sacrifice everything in an attempt to defeat him before his blitz of devastation and ruin puts an end to the universe. (Robert Downey Jr., Chris Evans)</desc>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/5f010983e0ba84c7365e/image" />
@@ -2699,7 +2695,7 @@
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261204122000 +0000" stop="20261204131000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204122800 +0000" stop="20261204131500 +0000" channel="mjh-channel-9-nsw">
     <title>See No Evil</title>
     <sub-title>The Painted Truck</sub-title>
     <desc>Detectives turn to CCTV footage following the shooting of an elderly man taking a nighttime walk in Loveland, Texas. The surveillance images reveal that the driver of an old pickup truck could hold the key to identifying the man's killer.</desc>
@@ -2712,7 +2708,7 @@
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261204131000 +0000" stop="20261204140000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204131500 +0000" stop="20261204140800 +0000" channel="mjh-channel-9-nsw">
     <title>Tipping Point</title>
     <sub-title>Episode 51</sub-title>
     <desc>Foluke, Adam, and Mo are pit against a mesmerising machine. There are mystery prizes and a jaw-dropping jackpot up for grabs for any player.</desc>
@@ -2725,7 +2721,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261204140000 +0000" stop="20261204143000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204140800 +0000" stop="20261204143800 +0000" channel="mjh-channel-9-nsw">
     <title>Cross Court</title>
     <sub-title>Episode 8</sub-title>
     <desc>Join Todd Woodbridge and Jelena Dokic as they explore tennis from a new angle in the lead up to the 2027 Australian Summer of Tennis.</desc>
@@ -2738,7 +2734,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261204143000 +0000" stop="20261204150000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204143800 +0000" stop="20261204150700 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
     <sub-title>OrganizeMe</sub-title>
     <desc>Home shopping programme.</desc>
@@ -2751,7 +2747,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261204150000 +0000" stop="20261204153000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204150700 +0000" stop="20261204153500 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
     <sub-title>Thin Lizzy Xcellerate35</sub-title>
     <desc>Home shopping programme.</desc>
@@ -2764,7 +2760,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261204153000 +0000" stop="20261204160000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204153500 +0000" stop="20261204160400 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
     <sub-title>Kelton Cookware</sub-title>
     <desc>Home shopping programme.</desc>
@@ -2777,7 +2773,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261204160000 +0000" stop="20261204163000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204160400 +0000" stop="20261204163200 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
     <sub-title>Thin Lizzy Liquid Foundation</sub-title>
     <desc>Home shopping programme.</desc>
@@ -2790,7 +2786,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261204163000 +0000" stop="20261204170000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204163200 +0000" stop="20261204170100 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
     <sub-title>RowShaper</sub-title>
     <desc>Home shopping programme.</desc>
@@ -2803,7 +2799,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261204170000 +0000" stop="20261204173000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204170100 +0000" stop="20261204173300 +0000" channel="mjh-channel-9-nsw">
     <title>Skippy</title>
     <sub-title>A Work Of Art</sub-title>
     <desc>Skippy makes friends with a famous, yet eccentric, wildlife painter who comes to the Waratah National Park on a commission from Sir Adrian Gillespie.</desc>
@@ -2816,7 +2812,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261204173000 +0000" stop="20261204180000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204173300 +0000" stop="20261204180100 +0000" channel="mjh-channel-9-nsw">
     <title>Global Shop</title>
     <sub-title>Dr Ho's MotionCiser</sub-title>
     <desc>Home shopping programme.</desc>
@@ -2829,7 +2825,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261204180000 +0000" stop="20261204183000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204180100 +0000" stop="20261204183000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
     <sub-title>Thin Lizzy Puffy Eye Remover</sub-title>
     <desc>Home shopping programme.</desc>
@@ -2855,7 +2851,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261204190000 +0000" stop="20261204193000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204190000 +0000" stop="20261204192900 +0000" channel="mjh-channel-9-nsw">
     <title>Our State On A Plate</title>
     <sub-title>Episode 1</sub-title>
     <desc>A Western Australian-based food programme focused on their unique local produce, meeting primary producers and inspiring viewers with amazing, mouthwatering recipes.</desc>
@@ -2868,7 +2864,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261204193000 +0000" stop="20261204200000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261204192900 +0000" stop="20261204200000 +0000" channel="mjh-channel-9-nsw">
     <title>A Current Affair</title>
     <sub-title>Friday 4 December 2026</sub-title>
     <desc>A Current Affair covers the realms of politics, crime, human rights, science, technology, celebrities and entertainment - all investigated by a dedicated team.</desc>
@@ -2911,7 +2907,7 @@
     <episode-num system="xmltv_ns">2025.2.</episode-num>
     <episode-num system="original-air-date">2026-12-05</episode-num>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261205060000 +0000" stop="20261205062700 +0000" channel="mjh-channel-9-nsw">
     <title>9News First at Five</title>
     <sub-title>Saturday 5 December 2026</sub-title>
     <desc>Join the 9News First At Five team for all the latest from around the country as well as sport and weather.</desc>
@@ -2921,7 +2917,7 @@
     <episode-num system="xmltv_ns">2025.96.</episode-num>
     <episode-num system="original-air-date">2026-12-05</episode-num>
   </programme>
-  <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261205062700 +0000" stop="20261205065900 +0000" channel="mjh-channel-9-nsw">
     <title>Find My Country House Australia</title>
     <sub-title>Latrobe Valley</sub-title>
     <desc>Tired of cramped living, artist Adriane hunts the Latrobe Valley for her dream home. Joined by best friend Debbie, she's looking for a peaceful lifestyle, a beautiful garden, and plenty of space to create.</desc>
@@ -2934,7 +2930,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261205070000 +0000" stop="20261205080000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261205065900 +0000" stop="20261205080000 +0000" channel="mjh-channel-9-nsw">
     <title>9News Saturday</title>
     <sub-title>Saturday 5 December 2026</sub-title>
     <desc>Join 9News for the latest in news and events that affect you in your local city, as well as news from across Australia and the world.</desc>
@@ -2944,7 +2940,7 @@
     <episode-num system="xmltv_ns">4.48.</episode-num>
     <episode-num system="original-air-date">2026-12-05</episode-num>
   </programme>
-  <programme start="20261205080000 +0000" stop="20261205083000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261205080000 +0000" stop="20261205083100 +0000" channel="mjh-channel-9-nsw">
     <title>A Current Affair</title>
     <sub-title>Saturday 5 December 2026</sub-title>
     <desc>A Current Affair covers the realms of politics, crime, human rights, science, technology, celebrities and entertainment - all investigated by a dedicated team.</desc>
@@ -2954,7 +2950,7 @@
     <episode-num system="xmltv_ns">2025.48.</episode-num>
     <episode-num system="original-air-date">2026-12-05</episode-num>
   </programme>
-  <programme start="20261205083000 +0000" stop="20261205115000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261205083100 +0000" stop="20261205114800 +0000" channel="mjh-channel-9-nsw">
     <title>Harry Potter And The Philosopher's Stone</title>
     <desc>Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a wizard, with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry.</desc>
     <category>Drama</category>
@@ -2963,7 +2959,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261205115000 +0000" stop="20261205125000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261205114800 +0000" stop="20261205124200 +0000" channel="mjh-channel-9-nsw">
     <title>TBA</title>
     <sub-title>TBA</sub-title>
     <desc>TBA</desc>
@@ -2975,7 +2971,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261205125000 +0000" stop="20261205134000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261205124200 +0000" stop="20261205133700 +0000" channel="mjh-channel-9-nsw">
     <title>Dirty John</title>
     <sub-title>One Shoe</sub-title>
     <desc>Debra and John's meeting with a lawyer leaves everyone rattled. In flashbacks, a dogged cop closes in on John with help from the first Mrs Meehan.</desc>
@@ -2988,7 +2984,7 @@
       <value>MA 15+</value>
     </rating>
   </programme>
-  <programme start="20261205134000 +0000" stop="20261205143000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261205133700 +0000" stop="20261205143900 +0000" channel="mjh-channel-9-nsw">
     <title>Great Getaways</title>
     <sub-title>Episode 2</sub-title>
     <desc>This week on Great Getaways: taking a culinary tour of Athens, powering up at Super Nintendo World at Universal Studios, recharging at a yoga retreat in Far North Queensland plus exploring Antarctica.</desc>
@@ -3001,10 +2997,10 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261205143000 +0000" stop="20261205150000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261205143900 +0000" stop="20261205151000 +0000" channel="mjh-channel-9-nsw">
     <title>The Garden Gurus</title>
-    <sub-title>Episode 16</sub-title>
-    <desc>This week on The Garden Gurus, Trevor discovers how to keep high-traffic lawn areas looking their best, while Angie shares some helpful tips to help your indoor plants thrive.</desc>
+    <sub-title>Episode 16 of Season 41</sub-title>
+    <desc>This week on The Garden Gurus, Trevor discovers how to keep high-traffic lawn areas looking their best, while Bonnie explores some great gift ideas for any green thumb</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/87125b97edeb61f0b37a/image" />
     <episode-num system="SxxExx">S41E16</episode-num>
@@ -3014,7 +3010,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261205150000 +0000" stop="20261205153000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261205151000 +0000" stop="20261205153900 +0000" channel="mjh-channel-9-nsw">
     <title>The Incredible Journey</title>
     <sub-title>The Last Soldier - Shoichi Yokoi</sub-title>
     <desc>Religious program.</desc>
@@ -3026,7 +3022,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261205153000 +0000" stop="20261205160000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261205153900 +0000" stop="20261205160700 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
     <sub-title>OrganizeMe</sub-title>
     <desc>Home shopping programme.</desc>
@@ -3039,7 +3035,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261205160000 +0000" stop="20261205163000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261205160700 +0000" stop="20261205163600 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
     <sub-title>Thin Lizzy Xcellerate35</sub-title>
     <desc>Home shopping programme.</desc>
@@ -3052,7 +3048,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261205163000 +0000" stop="20261205170000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261205163600 +0000" stop="20261205170400 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
     <sub-title>Kelton Cookware</sub-title>
     <desc>Home shopping programme.</desc>
@@ -3065,7 +3061,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261205170000 +0000" stop="20261205173000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261205170400 +0000" stop="20261205173300 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
     <sub-title>Thin Lizzy Liquid Foundation</sub-title>
     <desc>Home shopping programme.</desc>
@@ -3078,7 +3074,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261205173000 +0000" stop="20261205180000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261205173300 +0000" stop="20261205180100 +0000" channel="mjh-channel-9-nsw">
     <title>Global Shop</title>
     <sub-title>Eezy Breezy</sub-title>
     <desc>Home shopping programme.</desc>
@@ -3091,7 +3087,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261205180000 +0000" stop="20261205183000 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261205180100 +0000" stop="20261205183000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
     <sub-title>RowShaper</sub-title>
     <desc>Home shopping programme.</desc>
@@ -3335,12 +3331,12 @@
   </programme>
   <programme start="20261206143000 +0000" stop="20261206150000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
-    <sub-title>Episode 11 of Season 2016</sub-title>
+    <sub-title>Handy Saw</sub-title>
     <desc>Home shopping programme.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c31d850c0d1008a48572/image" />
-    <episode-num system="SxxExx">S2016E11</episode-num>
-    <episode-num system="xmltv_ns">2015.10.</episode-num>
+    <episode-num system="SxxExx">S2016E300</episode-num>
+    <episode-num system="xmltv_ns">2015.299.</episode-num>
     <episode-num system="original-air-date">2026-12-06</episode-num>
     <rating>
       <value>G</value>
@@ -3348,12 +3344,12 @@
   </programme>
   <programme start="20261206150000 +0000" stop="20261206153000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
-    <sub-title>Episode 11 of Season 2016</sub-title>
+    <sub-title>Kelton Cookware</sub-title>
     <desc>Home shopping programme.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c31d850c0d1008a48572/image" />
-    <episode-num system="SxxExx">S2016E11</episode-num>
-    <episode-num system="xmltv_ns">2015.10.</episode-num>
+    <episode-num system="SxxExx">S2016E273</episode-num>
+    <episode-num system="xmltv_ns">2015.272.</episode-num>
     <episode-num system="original-air-date">2026-12-06</episode-num>
     <rating>
       <value>G</value>
@@ -3361,12 +3357,12 @@
   </programme>
   <programme start="20261206153000 +0000" stop="20261206160000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
-    <sub-title>Episode 11 of Season 2016</sub-title>
+    <sub-title>Thin Lizzy Puffy Eye Remover</sub-title>
     <desc>Home shopping programme.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c31d850c0d1008a48572/image" />
-    <episode-num system="SxxExx">S2016E11</episode-num>
-    <episode-num system="xmltv_ns">2015.10.</episode-num>
+    <episode-num system="SxxExx">S2016E302</episode-num>
+    <episode-num system="xmltv_ns">2015.301.</episode-num>
     <episode-num system="original-air-date">2026-12-06</episode-num>
     <rating>
       <value>G</value>
@@ -3374,12 +3370,12 @@
   </programme>
   <programme start="20261206160000 +0000" stop="20261206163000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
-    <sub-title>Episode 11 of Season 2016</sub-title>
+    <sub-title>Renovator Better Grip</sub-title>
     <desc>Home shopping programme.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c31d850c0d1008a48572/image" />
-    <episode-num system="SxxExx">S2016E11</episode-num>
-    <episode-num system="xmltv_ns">2015.10.</episode-num>
+    <episode-num system="SxxExx">S2016E301</episode-num>
+    <episode-num system="xmltv_ns">2015.300.</episode-num>
     <episode-num system="original-air-date">2026-12-06</episode-num>
     <rating>
       <value>G</value>
@@ -3387,12 +3383,12 @@
   </programme>
   <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
-    <sub-title>Episode 11 of Season 2016</sub-title>
+    <sub-title>OrganizeMe</sub-title>
     <desc>Home shopping programme.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c31d850c0d1008a48572/image" />
-    <episode-num system="SxxExx">S2016E11</episode-num>
-    <episode-num system="xmltv_ns">2015.10.</episode-num>
+    <episode-num system="SxxExx">S2016E304</episode-num>
+    <episode-num system="xmltv_ns">2015.303.</episode-num>
     <episode-num system="original-air-date">2026-12-06</episode-num>
     <rating>
       <value>G</value>
@@ -3616,12 +3612,12 @@
   </programme>
   <programme start="20261207143000 +0000" stop="20261207150000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
-    <sub-title>Episode 11 of Season 2016</sub-title>
+    <sub-title>Total Gym Fit</sub-title>
     <desc>Home shopping programme.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c31d850c0d1008a48572/image" />
-    <episode-num system="SxxExx">S2016E11</episode-num>
-    <episode-num system="xmltv_ns">2015.10.</episode-num>
+    <episode-num system="SxxExx">S2016E274</episode-num>
+    <episode-num system="xmltv_ns">2015.273.</episode-num>
     <episode-num system="original-air-date">2026-12-07</episode-num>
     <rating>
       <value>G</value>
@@ -3629,12 +3625,12 @@
   </programme>
   <programme start="20261207150000 +0000" stop="20261207153000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
-    <sub-title>Episode 11 of Season 2016</sub-title>
+    <sub-title>Handy Saw</sub-title>
     <desc>Home shopping programme.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c31d850c0d1008a48572/image" />
-    <episode-num system="SxxExx">S2016E11</episode-num>
-    <episode-num system="xmltv_ns">2015.10.</episode-num>
+    <episode-num system="SxxExx">S2016E300</episode-num>
+    <episode-num system="xmltv_ns">2015.299.</episode-num>
     <episode-num system="original-air-date">2026-12-07</episode-num>
     <rating>
       <value>G</value>
@@ -3655,12 +3651,12 @@
   </programme>
   <programme start="20261207160000 +0000" stop="20261207163000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
-    <sub-title>Episode 11 of Season 2016</sub-title>
+    <sub-title>Kelton Cookware</sub-title>
     <desc>Home shopping programme.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c31d850c0d1008a48572/image" />
-    <episode-num system="SxxExx">S2016E11</episode-num>
-    <episode-num system="xmltv_ns">2015.10.</episode-num>
+    <episode-num system="SxxExx">S2016E273</episode-num>
+    <episode-num system="xmltv_ns">2015.272.</episode-num>
     <episode-num system="original-air-date">2026-12-07</episode-num>
     <rating>
       <value>G</value>
@@ -3668,12 +3664,12 @@
   </programme>
   <programme start="20261207163000 +0000" stop="20261207170000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
-    <sub-title>Episode 11 of Season 2016</sub-title>
+    <sub-title>Thin Lizzy Puffy Eye Remover</sub-title>
     <desc>Home shopping programme.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c31d850c0d1008a48572/image" />
-    <episode-num system="SxxExx">S2016E11</episode-num>
-    <episode-num system="xmltv_ns">2015.10.</episode-num>
+    <episode-num system="SxxExx">S2016E302</episode-num>
+    <episode-num system="xmltv_ns">2015.301.</episode-num>
     <episode-num system="original-air-date">2026-12-07</episode-num>
     <rating>
       <value>G</value>
@@ -3919,12 +3915,12 @@
   </programme>
   <programme start="20261208143000 +0000" stop="20261208150000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
-    <sub-title>Episode 11 of Season 2016</sub-title>
+    <sub-title>Renovator Better Grip</sub-title>
     <desc>Home shopping programme.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c31d850c0d1008a48572/image" />
-    <episode-num system="SxxExx">S2016E11</episode-num>
-    <episode-num system="xmltv_ns">2015.10.</episode-num>
+    <episode-num system="SxxExx">S2016E301</episode-num>
+    <episode-num system="xmltv_ns">2015.300.</episode-num>
     <episode-num system="original-air-date">2026-12-08</episode-num>
     <rating>
       <value>G</value>
@@ -3932,12 +3928,12 @@
   </programme>
   <programme start="20261208150000 +0000" stop="20261208153000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
-    <sub-title>Episode 11 of Season 2016</sub-title>
+    <sub-title>OrganizeMe</sub-title>
     <desc>Home shopping programme.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c31d850c0d1008a48572/image" />
-    <episode-num system="SxxExx">S2016E11</episode-num>
-    <episode-num system="xmltv_ns">2015.10.</episode-num>
+    <episode-num system="SxxExx">S2016E304</episode-num>
+    <episode-num system="xmltv_ns">2015.303.</episode-num>
     <episode-num system="original-air-date">2026-12-08</episode-num>
     <rating>
       <value>G</value>
@@ -3958,12 +3954,12 @@
   </programme>
   <programme start="20261208160000 +0000" stop="20261208163000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
-    <sub-title>Episode 11 of Season 2016</sub-title>
+    <sub-title>Total Gym Fit</sub-title>
     <desc>Home shopping programme.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c31d850c0d1008a48572/image" />
-    <episode-num system="SxxExx">S2016E11</episode-num>
-    <episode-num system="xmltv_ns">2015.10.</episode-num>
+    <episode-num system="SxxExx">S2016E274</episode-num>
+    <episode-num system="xmltv_ns">2015.273.</episode-num>
     <episode-num system="original-air-date">2026-12-08</episode-num>
     <rating>
       <value>G</value>
@@ -3971,12 +3967,12 @@
   </programme>
   <programme start="20261208163000 +0000" stop="20261208170000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
-    <sub-title>Episode 11 of Season 2016</sub-title>
+    <sub-title>Handy Saw</sub-title>
     <desc>Home shopping programme.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c31d850c0d1008a48572/image" />
-    <episode-num system="SxxExx">S2016E11</episode-num>
-    <episode-num system="xmltv_ns">2015.10.</episode-num>
+    <episode-num system="SxxExx">S2016E300</episode-num>
+    <episode-num system="xmltv_ns">2015.299.</episode-num>
     <episode-num system="original-air-date">2026-12-08</episode-num>
     <rating>
       <value>G</value>
@@ -4223,12 +4219,12 @@
   </programme>
   <programme start="20261209143000 +0000" stop="20261209150000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
-    <sub-title>Episode 11 of Season 2016</sub-title>
+    <sub-title>Kelton Cookware</sub-title>
     <desc>Home shopping programme.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c31d850c0d1008a48572/image" />
-    <episode-num system="SxxExx">S2016E11</episode-num>
-    <episode-num system="xmltv_ns">2015.10.</episode-num>
+    <episode-num system="SxxExx">S2016E273</episode-num>
+    <episode-num system="xmltv_ns">2015.272.</episode-num>
     <episode-num system="original-air-date">2026-12-09</episode-num>
     <rating>
       <value>G</value>
@@ -4236,12 +4232,12 @@
   </programme>
   <programme start="20261209150000 +0000" stop="20261209153000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
-    <sub-title>Episode 11 of Season 2016</sub-title>
+    <sub-title>Thin Lizzy Puffy Eye Remover</sub-title>
     <desc>Home shopping programme.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c31d850c0d1008a48572/image" />
-    <episode-num system="SxxExx">S2016E11</episode-num>
-    <episode-num system="xmltv_ns">2015.10.</episode-num>
+    <episode-num system="SxxExx">S2016E302</episode-num>
+    <episode-num system="xmltv_ns">2015.301.</episode-num>
     <episode-num system="original-air-date">2026-12-09</episode-num>
     <rating>
       <value>G</value>
@@ -4262,12 +4258,12 @@
   </programme>
   <programme start="20261209160000 +0000" stop="20261209163000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
-    <sub-title>Episode 11 of Season 2016</sub-title>
+    <sub-title>Renovator Better Grip</sub-title>
     <desc>Home shopping programme.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c31d850c0d1008a48572/image" />
-    <episode-num system="SxxExx">S2016E11</episode-num>
-    <episode-num system="xmltv_ns">2015.10.</episode-num>
+    <episode-num system="SxxExx">S2016E301</episode-num>
+    <episode-num system="xmltv_ns">2015.300.</episode-num>
     <episode-num system="original-air-date">2026-12-09</episode-num>
     <rating>
       <value>G</value>
@@ -4275,12 +4271,12 @@
   </programme>
   <programme start="20261209163000 +0000" stop="20261209170000 +0000" channel="mjh-channel-9-nsw">
     <title>TV Shop - Home Shopping</title>
-    <sub-title>Episode 11 of Season 2016</sub-title>
+    <sub-title>OrganizeMe</sub-title>
     <desc>Home shopping programme.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c31d850c0d1008a48572/image" />
-    <episode-num system="SxxExx">S2016E11</episode-num>
-    <episode-num system="xmltv_ns">2015.10.</episode-num>
+    <episode-num system="SxxExx">S2016E304</episode-num>
+    <episode-num system="xmltv_ns">2015.303.</episode-num>
     <episode-num system="original-air-date">2026-12-09</episode-num>
     <rating>
       <value>G</value>
@@ -4342,32 +4338,6 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261203010000 +0000" stop="20261203020235 +0000" channel="mjh-seven-syd">
-    <title>Christmas House Wars</title>
-    <sub-title>Episode 4 of Season 26</sub-title>
-    <desc>After four weeks of decorating, climbing ladders, wrapping presents and dressing up pets, one family is about to become the inaugural winner of Christmas House Wars. But first, one final challenge.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/7df9ebe9c0bc410239a3/image" />
-    <episode-num system="SxxExx">S26E04</episode-num>
-    <episode-num system="xmltv_ns">25.3.</episode-num>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203020235 +0000" stop="20261203030225 +0000" channel="mjh-seven-syd">
-    <title>Time Is Money</title>
-    <sub-title>Episode 14 of Season 1</sub-title>
-    <desc>Sara Davies hosts the quickest quiz where contestants are given their prize money from the start but must race to keep hold of it. Only one can make the final and a chance to win big.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/16ecceb84aa57c30a5de/image" />
-    <episode-num system="SxxExx">S01E14</episode-num>
-    <episode-num system="xmltv_ns">0.13.</episode-num>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-  </programme>
   <programme start="20261203030225 +0000" stop="20261203040100 +0000" channel="mjh-seven-syd">
     <title>Bridge Of Lies</title>
     <sub-title>Episode 5</sub-title>
@@ -4394,7 +4364,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261203050000 +0000" stop="20261203055805 +0000" channel="mjh-seven-syd">
+  <programme start="20261203050000 +0000" stop="20261203055755 +0000" channel="mjh-seven-syd">
     <title>Seven News At 4</title>
     <sub-title>Thursday 3 December 2026</sub-title>
     <desc>Seven News live coverage of local, national and international news, plus sport, finance and weather updates. Go to 7NEWS.com.au today for more live updates.</desc>
@@ -4404,7 +4374,7 @@
     <episode-num system="xmltv_ns">25.240.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203055805 +0000" stop="20261203065930 +0000" channel="mjh-seven-syd">
+  <programme start="20261203055755 +0000" stop="20261203065930 +0000" channel="mjh-seven-syd">
     <title>The Chase Australia</title>
     <sub-title>Episode 20 of Season 16</sub-title>
     <desc>Hosted by Larry Emdur, The Chase is a general knowledge race where players must ensure they stay one step ahead of the Chaser, some of the finest quiz brains in Australia. The Chase is on.</desc>
@@ -4440,7 +4410,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261203083125 +0000" stop="20261203090005 +0000" channel="mjh-seven-syd">
+  <programme start="20261203083125 +0000" stop="20261203090015 +0000" channel="mjh-seven-syd">
     <title>Home and Away</title>
     <sub-title>Episode 223</sub-title>
     <desc>Jo masks her struggles. Eden finds hope in good news. Sonny wants to lift the community's spirits.</desc>
@@ -4453,7 +4423,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261203090005 +0000" stop="20261203093000 +0000" channel="mjh-seven-syd">
+  <programme start="20261203090015 +0000" stop="20261203093035 +0000" channel="mjh-seven-syd">
     <title>Home and Away</title>
     <sub-title>Episode 224 of Season 39</sub-title>
     <desc>Courtney conceals a big secret. David has an idea that could change everything. Sonny presents the perfect party venue.</desc>
@@ -4466,7 +4436,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261203093000 +0000" stop="20261203122200 +0000" channel="mjh-seven-syd">
+  <programme start="20261203093035 +0000" stop="20261203122235 +0000" channel="mjh-seven-syd">
     <title>Love Actually</title>
     <desc>Love's causing chaos all over London. Even the PM is smitten. Ten separate stories intertwine in a Christmas Eve climax.</desc>
     <category>Drama</category>
@@ -4475,7 +4445,7 @@
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261203122200 +0000" stop="20261203135815 +0000" channel="mjh-seven-syd">
+  <programme start="20261203122235 +0000" stop="20261203135835 +0000" channel="mjh-seven-syd">
     <title>My Kitchen Rules</title>
     <sub-title>Episode 22</sub-title>
     <desc>It's the first MKR Semi-Final, as two teams go head to head for a spot in the Grand Final.</desc>
@@ -4488,7 +4458,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261203135815 +0000" stop="20261203150000 +0000" channel="mjh-seven-syd">
+  <programme start="20261203135835 +0000" stop="20261203150030 +0000" channel="mjh-seven-syd">
     <title>Vampire Academy</title>
     <sub-title>Darkness</sub-title>
     <desc>The aftermath of the Trials throws the Dominion into chaos. Christian faces a horrific truth. Rose takes drastic measures for her future. A betrayal causes Lissa to face her Darkness.</desc>
@@ -4501,7 +4471,7 @@
       <value>MA 15+</value>
     </rating>
   </programme>
-  <programme start="20261203150000 +0000" stop="20261203152945 +0000" channel="mjh-seven-syd">
+  <programme start="20261203150030 +0000" stop="20261203153015 +0000" channel="mjh-seven-syd">
     <title>Home Shopping</title>
     <sub-title>Kleva Black Friday (KBF262830A)</sub-title>
     <desc>Shopping program.</desc>
@@ -4514,7 +4484,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261203152945 +0000" stop="20261203155945 +0000" channel="mjh-seven-syd">
+  <programme start="20261203153015 +0000" stop="20261203160015 +0000" channel="mjh-seven-syd">
     <title>Home Shopping</title>
     <sub-title>KLEVA FX5 FLOOR WASHER (FX5FW2830A)</sub-title>
     <desc>Shopping program.</desc>
@@ -4527,7 +4497,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261203155945 +0000" stop="20261203162930 +0000" channel="mjh-seven-syd">
+  <programme start="20261203160015 +0000" stop="20261203163000 +0000" channel="mjh-seven-syd">
     <title>Home Shopping</title>
     <sub-title>SSP Black Friday (SSPBF262830A)</sub-title>
     <desc>Shopping program.</desc>
@@ -4540,7 +4510,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261203162930 +0000" stop="20261203170000 +0000" channel="mjh-seven-syd">
+  <programme start="20261203163000 +0000" stop="20261203170000 +0000" channel="mjh-seven-syd">
     <title>Home Shopping</title>
     <sub-title>Kleva Black Friday (KBF262830A)</sub-title>
     <desc>Shopping program.</desc>
@@ -4583,7 +4553,7 @@
     <episode-num system="xmltv_ns">25.241.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203220000 +0000" stop="20261204010200 +0000" channel="mjh-seven-syd">
+  <programme start="20261203220000 +0000" stop="20261204010000 +0000" channel="mjh-seven-syd">
     <title>The Morning Show</title>
     <sub-title>Episode 230</sub-title>
     <desc>Hosts Larry Emdur and Kylie Gillies present an Australian morning talk show featuring a mix of news, lifestyle and entertainment, alongside celebrity interviews, live music performances and viewer interaction.</desc>
@@ -4596,7 +4566,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261204010200 +0000" stop="20261204043010 +0000" channel="mjh-seven-syd">
+  <programme start="20261204010000 +0000" stop="20261204043000 +0000" channel="mjh-seven-syd">
     <title>NFL</title>
     <sub-title>Week 13: Chiefs @ Rams</sub-title>
     <desc>The Kansas City Chiefs take on the Los Angeles Rams, live and free AND streaming on 7plus. Start time: 12pm AEDT.</desc>
@@ -4606,7 +4576,7 @@
     <episode-num system="xmltv_ns">25.40.</episode-num>
     <episode-num system="original-air-date">2026-12-04</episode-num>
   </programme>
-  <programme start="20261204043010 +0000" stop="20261204050000 +0000" channel="mjh-seven-syd">
+  <programme start="20261204043000 +0000" stop="20261204050000 +0000" channel="mjh-seven-syd">
     <title>Border Security: International</title>
     <sub-title>Episode 2</sub-title>
     <desc>Two missing bags don't add up for an untruthful traveller. An American does a friend a favour that may land him in troubled waters. Mail centre officers discover art for narcotic's sake.</desc>
@@ -4652,7 +4622,7 @@
     <episode-num system="xmltv_ns">25.337.</episode-num>
     <episode-num system="original-air-date">2026-12-04</episode-num>
   </programme>
-  <programme start="20261204080030 +0000" stop="20261204093735 +0000" channel="mjh-seven-syd">
+  <programme start="20261204080030 +0000" stop="20261204093850 +0000" channel="mjh-seven-syd">
     <title>Better Homes And Gardens</title>
     <sub-title>Episode 61</sub-title>
     <desc>Joh and Pete are on the Sunshine Coast visiting a modern 'beach shack'. Charlie and Juliet freshen up an unloved front facade. Colin's food tour of Ireland continues. Melissa visits Retford Park.</desc>
@@ -4665,7 +4635,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261204093735 +0000" stop="20261204113750 +0000" channel="mjh-seven-syd">
+  <programme start="20261204093850 +0000" stop="20261204114035 +0000" channel="mjh-seven-syd">
     <title>A Good Day To Die Hard</title>
     <desc>John McClane travels to Russia to help out his seemingly wayward son, Jack, only to discover that Jack is a CIA operative working undercover.</desc>
     <category>Action &amp; Adventure</category>
@@ -4674,7 +4644,7 @@
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261204113750 +0000" stop="20261204131730 +0000" channel="mjh-seven-syd">
+  <programme start="20261204114035 +0000" stop="20261204132135 +0000" channel="mjh-seven-syd">
     <title>My Kitchen Rules</title>
     <sub-title>Episode 23</sub-title>
     <desc>It's Semi Final 2 as two teams fight it out for the last spot in the MKR Grand Final.</desc>
@@ -4687,7 +4657,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261204131730 +0000" stop="20261204142330 +0000" channel="mjh-seven-syd">
+  <programme start="20261204132135 +0000" stop="20261204141500 +0000" channel="mjh-seven-syd">
     <title>Jamestown</title>
     <sub-title>Episode 5</sub-title>
     <desc>Secretary Farlow returns with an intriguing alchemist in tow, which leads to an unusual revelation.</desc>
@@ -4700,7 +4670,7 @@
       <value>MA 15+</value>
     </rating>
   </programme>
-  <programme start="20261204142330 +0000" stop="20261204150000 +0000" channel="mjh-seven-syd">
+  <programme start="20261204141500 +0000" stop="20261204150000 +0000" channel="mjh-seven-syd">
     <title>Harry's Practice</title>
     <sub-title>Episode</sub-title>
     <desc>Join Dr Harry Cooper and Dr Katrina Warren for everything you need to know about animals.</desc>
@@ -4897,13 +4867,13 @@
     <episode-num system="xmltv_ns">25.23.</episode-num>
     <episode-num system="original-air-date">2026-12-05</episode-num>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261205143635 +0000" channel="mjh-seven-syd">
+  <programme start="20261205120000 +0000" stop="20261205143750 +0000" channel="mjh-seven-syd">
     <title>Miami Vice</title>
     <desc>When two detectives are asked to investigate the brutal murders of two federal agents, they find themselves pulled into the alluring and lethal world of drug traffickers.</desc>
     <category>Action &amp; Adventure</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/28ef3fd49526356fe009/image" />
   </programme>
-  <programme start="20261205143635 +0000" stop="20261205160000 +0000" channel="mjh-seven-syd">
+  <programme start="20261205143750 +0000" stop="20261205160000 +0000" channel="mjh-seven-syd">
     <title>Jamestown</title>
     <sub-title>Episode 6</sub-title>
     <desc>Yeardley reveals that the colony faces a new and potentially devastating threat, whilst Massinger finds himself in a vulnerable position. An eclipse darkens the sky and ghostly happenings finally out the Catholic spy and Samuel's true murderer.</desc>
@@ -4917,16 +4887,30 @@
     </rating>
   </programme>
   <programme start="20261205160000 +0000" stop="20261205163000 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+    <title>Home Shopping</title>
+    <sub-title>KLEVA FX5 FLOOR WASHER (FX5FW2830A)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E81</episode-num>
+    <episode-num system="xmltv_ns">0.80.</episode-num>
+    <episode-num system="original-air-date">2026-12-05</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
   <programme start="20261205163000 +0000" stop="20261205170000 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+    <title>Home Shopping</title>
+    <sub-title>Instant Hot Water Dispenser (KIHWD2830A)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E78</episode-num>
+    <episode-num system="xmltv_ns">0.77.</episode-num>
+    <episode-num system="original-air-date">2026-12-05</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
   <programme start="20261205170000 +0000" stop="20261205173030 +0000" channel="mjh-seven-syd">
     <title>It's Academic</title>
@@ -5000,7 +4984,7 @@
     <episode-num system="xmltv_ns">25.48.</episode-num>
     <episode-num system="original-air-date">2026-12-05</episode-num>
   </programme>
-  <programme start="20261205230000 +0000" stop="20261206005920 +0000" channel="mjh-seven-syd">
+  <programme start="20261205230000 +0000" stop="20261206005845 +0000" channel="mjh-seven-syd">
     <title>The Morning Show - Weekend</title>
     <sub-title>Episode 46 of Season 26</sub-title>
     <desc>Join Larry Emdur and Kylie Gillies to catch up on all the highlights from this week's program, including a variety of segments on the latest news and entertainment.</desc>
@@ -5013,7 +4997,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261206005920 +0000" stop="20261206013000 +0000" channel="mjh-seven-syd">
+  <programme start="20261206005845 +0000" stop="20261206013010 +0000" channel="mjh-seven-syd">
     <title>Christmas With The Salvos 2026</title>
     <desc>The Salvation Army Australia marks the festive season with a television special celebrating the hope and joy of Christmas.</desc>
     <category>Music</category>
@@ -5022,7 +5006,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261206013000 +0000" stop="20261206023000 +0000" channel="mjh-seven-syd">
+  <programme start="20261206013010 +0000" stop="20261206022910 +0000" channel="mjh-seven-syd">
     <title>Tour De Cure 2026 - Signature Tour</title>
     <desc>Professor Richard Scolyer's final ride marks 20 years of the mighty Tour de Cure. A story of endurance and hope. 200 cyclists conquer the 9-day journey from Canberra to Hobart. Hosted by Mark Beretta.</desc>
     <category>Sports</category>
@@ -5031,7 +5015,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261206023000 +0000" stop="20261206041500 +0000" channel="mjh-seven-syd">
+  <programme start="20261206022910 +0000" stop="20261206041515 +0000" channel="mjh-seven-syd">
     <title>My Kitchen Rules</title>
     <sub-title>Episode 22</sub-title>
     <desc>It's the first MKR Semi-Final, as two teams go head to head for a spot in the Grand Final.</desc>
@@ -5044,7 +5028,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261206041500 +0000" stop="20261206060000 +0000" channel="mjh-seven-syd">
+  <programme start="20261206041515 +0000" stop="20261206060000 +0000" channel="mjh-seven-syd">
     <title>My Kitchen Rules</title>
     <sub-title>Episode 23</sub-title>
     <desc>It's Semi Final 2 as two teams fight it out for the last spot in the MKR Grand Final.</desc>
@@ -5103,7 +5087,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261206100000 +0000" stop="20261206110610 +0000" channel="mjh-seven-syd">
+  <programme start="20261206100000 +0000" stop="20261206110640 +0000" channel="mjh-seven-syd">
     <title>7NEWS Spotlight</title>
     <sub-title>Sunday 6 December 2026</sub-title>
     <desc>A series of investigative specials focusing on major breaking news events and long-form investigations of national significance.</desc>
@@ -5113,7 +5097,7 @@
     <episode-num system="xmltv_ns">25.23.</episode-num>
     <episode-num system="original-air-date">2026-12-06</episode-num>
   </programme>
-  <programme start="20261206110610 +0000" stop="20261206120000 +0000" channel="mjh-seven-syd">
+  <programme start="20261206110640 +0000" stop="20261206120000 +0000" channel="mjh-seven-syd">
     <title>The Speedboat Killer</title>
     <sub-title>Episode 2 of Season 1</sub-title>
     <desc>This documentary tells the case of an online date that ended in tragedy. Charlotte Brown died, but was it an accident?</desc>
@@ -5126,7 +5110,7 @@
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261206120000 +0000" stop="20261206131440 +0000" channel="mjh-seven-syd">
+  <programme start="20261206120000 +0000" stop="20261206131910 +0000" channel="mjh-seven-syd">
     <title>Crime Investigation Australia</title>
     <sub-title>Almost A Perfect Murder - Bill &amp; Pamela Weightman</sub-title>
     <desc>In January 2000, the bodies of Pamela and Bill Weightman were found in the wreck of their car at the base of a cliff Police said it was an accident, but Pam's sister was convinced they were murdered.</desc>
@@ -5139,7 +5123,7 @@
       <value>MA 15+</value>
     </rating>
   </programme>
-  <programme start="20261206131440 +0000" stop="20261206141000 +0000" channel="mjh-seven-syd">
+  <programme start="20261206131910 +0000" stop="20261206141410 +0000" channel="mjh-seven-syd">
     <title>Pure Genius</title>
     <sub-title>Hero Worship</sub-title>
     <desc>When a woman arrives at Bunker Hill with a mysterious lung ailment, James is conflicted after he connects other respiratory cases in her area to possible contamination from a microchip factory owned by his hero, 
@@ -5153,7 +5137,7 @@ tech guru Douglas Prescott.</desc>
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261206141000 +0000" stop="20261206150200 +0000" channel="mjh-seven-syd">
+  <programme start="20261206141410 +0000" stop="20261206150200 +0000" channel="mjh-seven-syd">
     <title>Harry's Practice</title>
     <sub-title>Episode 50 of Season 1</sub-title>
     <desc>Join Dr Harry Cooper and Dr Katrina Warren for everything you need to know about animals.</desc>
@@ -5166,29 +5150,57 @@ tech guru Douglas Prescott.</desc>
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261206150200 +0000" stop="20261206153200 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+  <programme start="20261206150200 +0000" stop="20261206153145 +0000" channel="mjh-seven-syd">
+    <title>Home Shopping</title>
+    <sub-title>KLEVA FX5 FLOOR WASHER (FX5FW2830A)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E81</episode-num>
+    <episode-num system="xmltv_ns">0.80.</episode-num>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
-  <programme start="20261206153200 +0000" stop="20261206160200 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+  <programme start="20261206153145 +0000" stop="20261206160145 +0000" channel="mjh-seven-syd">
+    <title>Home Shopping</title>
+    <sub-title>Instant Hot Water Dispenser (KIHWD2830A)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E78</episode-num>
+    <episode-num system="xmltv_ns">0.77.</episode-num>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
-  <programme start="20261206160200 +0000" stop="20261206163200 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+  <programme start="20261206160145 +0000" stop="20261206163130 +0000" channel="mjh-seven-syd">
+    <title>Home Shopping</title>
+    <sub-title>Super Sleeper Pro (SSP14992830H)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E76</episode-num>
+    <episode-num system="xmltv_ns">0.75.</episode-num>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
-  <programme start="20261206163200 +0000" stop="20261206170200 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+  <programme start="20261206163130 +0000" stop="20261206170200 +0000" channel="mjh-seven-syd">
+    <title>Home Shopping</title>
+    <sub-title>Instant Hot Water Dispenser (KIHWD2830A)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E78</episode-num>
+    <episode-num system="xmltv_ns">0.77.</episode-num>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
   <programme start="20261206170200 +0000" stop="20261206180000 +0000" channel="mjh-seven-syd">
     <title>NBC Today</title>
@@ -5447,28 +5459,56 @@ tech guru Douglas Prescott.</desc>
     </rating>
   </programme>
   <programme start="20261207150000 +0000" stop="20261207153000 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+    <title>Home Shopping</title>
+    <sub-title>KLEVA FX5 FLOOR WASHER (FX5FW2830A)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E81</episode-num>
+    <episode-num system="xmltv_ns">0.80.</episode-num>
+    <episode-num system="original-air-date">2026-12-07</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
   <programme start="20261207153000 +0000" stop="20261207160000 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+    <title>Home Shopping</title>
+    <sub-title>Super Sleeper Pro (SSP14992830H)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E76</episode-num>
+    <episode-num system="xmltv_ns">0.75.</episode-num>
+    <episode-num system="original-air-date">2026-12-07</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
   <programme start="20261207160000 +0000" stop="20261207163000 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+    <title>Home Shopping</title>
+    <sub-title>Instant Hot Water Dispenser (KIHWD2830A)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E78</episode-num>
+    <episode-num system="xmltv_ns">0.77.</episode-num>
+    <episode-num system="original-air-date">2026-12-07</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
   <programme start="20261207163000 +0000" stop="20261207170000 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+    <title>Home Shopping</title>
+    <sub-title>KLEVA FX5 FLOOR WASHER (FX5FW2830A)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E81</episode-num>
+    <episode-num system="xmltv_ns">0.80.</episode-num>
+    <episode-num system="original-air-date">2026-12-07</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
   <programme start="20261207170000 +0000" stop="20261207180000 +0000" channel="mjh-seven-syd">
     <title>NBC Today</title>
@@ -5513,7 +5553,7 @@ tech guru Douglas Prescott.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261208010000 +0000" stop="20261208014815 +0000" channel="mjh-seven-syd">
+  <programme start="20261208010000 +0000" stop="20261208014730 +0000" channel="mjh-seven-syd">
     <title>Blankety Blank</title>
     <sub-title>Episode 7</sub-title>
     <desc>Bradley Walsh hosts as Helen George, Ria Lina, Dean McCullough, Josh Widdicombe, Sam Quek and Sam Campbell try to fill in the missing blanks and win prizes for some lucky contestants.</desc>
@@ -5526,7 +5566,7 @@ tech guru Douglas Prescott.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261208014815 +0000" stop="20261208023935 +0000" channel="mjh-seven-syd">
+  <programme start="20261208014730 +0000" stop="20261208023725 +0000" channel="mjh-seven-syd">
     <title>Blankety Blank</title>
     <sub-title>Episode 1</sub-title>
     <desc>With Denise Van Outen, Ellie Simmonds, Chris Eubank, Frank Skinner and Joey Essex.</desc>
@@ -5539,7 +5579,7 @@ tech guru Douglas Prescott.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261208023935 +0000" stop="20261208030045 +0000" channel="mjh-seven-syd">
+  <programme start="20261208023725 +0000" stop="20261208025835 +0000" channel="mjh-seven-syd">
     <title>Motorbike Cops</title>
     <sub-title>Episode 2</sub-title>
     <desc>Mark and Paul cop a stream of abuse from a young P plater whose temper gets the better of him. A young man gets busted texting a girl while driving.</desc>
@@ -5552,7 +5592,7 @@ tech guru Douglas Prescott.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261208030045 +0000" stop="20261208040205 +0000" channel="mjh-seven-syd">
+  <programme start="20261208025835 +0000" stop="20261208035955 +0000" channel="mjh-seven-syd">
     <title>Bridge Of Lies</title>
     <sub-title>Episode 8</sub-title>
     <desc>Teams of contestants must be on their toes and keep their eye on the prize as they attempt to cross a bridge made of stepping stones, stepping on the truths and avoiding the lies. Hosted by Ross Kemp</desc>
@@ -5565,7 +5605,7 @@ tech guru Douglas Prescott.</desc>
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261208040205 +0000" stop="20261208050000 +0000" channel="mjh-seven-syd">
+  <programme start="20261208035955 +0000" stop="20261208050000 +0000" channel="mjh-seven-syd">
     <title>The Chase</title>
     <sub-title>Episode 36 of Season 13</sub-title>
     <desc>Bradley Walsh presents as contestants Rachel, Chris, Judith and Adam work as a team to take on ruthless quiz genius the Chaser and secure a cash prize.</desc>
@@ -5686,28 +5726,56 @@ tech guru Douglas Prescott.</desc>
     </rating>
   </programme>
   <programme start="20261208150000 +0000" stop="20261208153000 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+    <title>Home Shopping</title>
+    <sub-title>Super Sleeper Pro (SSP14992830H)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E76</episode-num>
+    <episode-num system="xmltv_ns">0.75.</episode-num>
+    <episode-num system="original-air-date">2026-12-08</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
   <programme start="20261208153000 +0000" stop="20261208160000 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+    <title>Home Shopping</title>
+    <sub-title>Instant Hot Water Dispenser (KIHWD2830A)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E78</episode-num>
+    <episode-num system="xmltv_ns">0.77.</episode-num>
+    <episode-num system="original-air-date">2026-12-08</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
   <programme start="20261208160000 +0000" stop="20261208163000 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+    <title>Home Shopping</title>
+    <sub-title>KLEVA FX5 FLOOR WASHER (FX5FW2830A)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E81</episode-num>
+    <episode-num system="xmltv_ns">0.80.</episode-num>
+    <episode-num system="original-air-date">2026-12-08</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
   <programme start="20261208163000 +0000" stop="20261208170000 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+    <title>Home Shopping</title>
+    <sub-title>Super Sleeper Pro (SSP14992830H)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E76</episode-num>
+    <episode-num system="xmltv_ns">0.75.</episode-num>
+    <episode-num system="original-air-date">2026-12-08</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
   <programme start="20261208170000 +0000" stop="20261208180000 +0000" channel="mjh-seven-syd">
     <title>NBC Today</title>
@@ -5875,28 +5943,56 @@ tech guru Douglas Prescott.</desc>
     </rating>
   </programme>
   <programme start="20261209150000 +0000" stop="20261209153000 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+    <title>Home Shopping</title>
+    <sub-title>Instant Hot Water Dispenser (KIHWD2830A)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E78</episode-num>
+    <episode-num system="xmltv_ns">0.77.</episode-num>
+    <episode-num system="original-air-date">2026-12-09</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
   <programme start="20261209153000 +0000" stop="20261209160000 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+    <title>Home Shopping</title>
+    <sub-title>KLEVA FX5 FLOOR WASHER (FX5FW2830A)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E81</episode-num>
+    <episode-num system="xmltv_ns">0.80.</episode-num>
+    <episode-num system="original-air-date">2026-12-09</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
   <programme start="20261209160000 +0000" stop="20261209163000 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+    <title>Home Shopping</title>
+    <sub-title>Super Sleeper Pro (SSP14992830H)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E76</episode-num>
+    <episode-num system="xmltv_ns">0.75.</episode-num>
+    <episode-num system="original-air-date">2026-12-09</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
   <programme start="20261209163000 +0000" stop="20261209170000 +0000" channel="mjh-seven-syd">
-    <title>TBA</title>
-    <desc>Programming to be announced.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e19e5706caa9e640e7cf/image" />
+    <title>Home Shopping</title>
+    <sub-title>Instant Hot Water Dispenser (KIHWD2830A)</sub-title>
+    <desc>Shopping program.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S01E78</episode-num>
+    <episode-num system="xmltv_ns">0.77.</episode-num>
+    <episode-num system="original-air-date">2026-12-09</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
   </programme>
   <programme start="20261209170000 +0000" stop="20261209180000 +0000" channel="mjh-seven-syd">
     <title>NBC Today</title>
@@ -5941,43 +6037,7 @@ tech guru Douglas Prescott.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261203010000 +0000" stop="20261203013000 +0000" channel="mjh-10-nsw">
-    <title>Farm to Fork</title>
-    <sub-title>Episode 24</sub-title>
-    <desc>Chefs travel across Australia seeking fresh local produce to create inspiring home recipes.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/4ffaa063faca3297c1a2/image" />
-    <episode-num system="SxxExx">S08E24</episode-num>
-    <episode-num system="xmltv_ns">7.23.</episode-num>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme start="20261203013000 +0000" stop="20261203020000 +0000" channel="mjh-10-nsw">
-    <title>Millionaire Hot Seat</title>
-    <sub-title>Episode 96 of Season 16</sub-title>
-    <desc>Snake catcher Bronte and World Karaoke Championships finalist Jason are amongst the six enthusiastic contestants hoping to take home the winning prize.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/f348f0a2ee0f071db799/image" />
-    <episode-num system="SxxExx">S16E96</episode-num>
-    <episode-num system="xmltv_ns">15.95.</episode-num>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203020000 +0000" stop="20261203030000 +0000" channel="mjh-10-nsw">
-    <title>10 News: Lunchtime</title>
-    <sub-title>Thursday 3 December 2026</sub-title>
-    <desc>Comprehensive coverage of local, national and international news. Plus, all the latest sport and weather.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/de75598e9717b3fa4d9a/image" />
-    <episode-num system="SxxExx">S2026E234</episode-num>
-    <episode-num system="xmltv_ns">2025.233.</episode-num>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203030000 +0000" stop="20261203033000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203030000 +0000" stop="20261203033020 +0000" channel="mjh-10-nsw">
     <title>Deal Or No Deal</title>
     <sub-title>Episode 22</sub-title>
     <desc>Gorgeous Grace is the Cool Yiayia we all want to be our own. Grace and her favourite grand daughter April are hoping to win 20k to help fund April's honeymoon and some ink for Grace.</desc>
@@ -5990,7 +6050,7 @@ tech guru Douglas Prescott.</desc>
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261203033000 +0000" stop="20261203043000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203033020 +0000" stop="20261203042920 +0000" channel="mjh-10-nsw">
     <title>The Finish Line</title>
     <sub-title>Episode 4</sub-title>
     <desc>Roman Kemp returns to host the quiz show with sidekick Sarah Greene - contestants race in moving podiums across the studio floor. Correct answers get the players moving, wrong answers will stop them.</desc>
@@ -6003,7 +6063,7 @@ tech guru Douglas Prescott.</desc>
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261203043000 +0000" stop="20261203053000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203042920 +0000" stop="20261203053108 +0000" channel="mjh-10-nsw">
     <title>Lingo</title>
     <sub-title>Episode 37</sub-title>
     <desc>A quiz in which three pairs of contestants go head-to-head, using their powers of deduction quickly to work out the words that appear in the Lingo grids and puzzle-words.</desc>
@@ -6016,9 +6076,9 @@ tech guru Douglas Prescott.</desc>
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261203053000 +0000" stop="20261203060000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203053108 +0000" stop="20261203060000 +0000" channel="mjh-10-nsw">
     <title>The Bold and the Beautiful</title>
-    <sub-title>Episode 9916 of Season 2026</sub-title>
+    <sub-title>Episode 9916</sub-title>
     <desc>The Forresters gather for Thanksgiving.</desc>
     <category>Drama</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/2cab0061481dfd0cb327/image" />
@@ -6039,7 +6099,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">2025.240.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203073000 +0000" stop="20261203080000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203073000 +0000" stop="20261203075949 +0000" channel="mjh-10-nsw">
     <title>Deal Or No Deal</title>
     <sub-title>Episode 33 of Season 2</sub-title>
     <desc>74yr old Josephine is young at heart and has the dance moves to prove it. Can she win enough to go to Graceland? She'll have to take the lead as she goes toe to toe with The Banker.</desc>
@@ -6052,7 +6112,7 @@ tech guru Douglas Prescott.</desc>
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261203080000 +0000" stop="20261203083000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203075949 +0000" stop="20261203083057 +0000" channel="mjh-10-nsw">
     <title>Millionaire Hot Seat</title>
     <sub-title>Episode 194 of Season 16</sub-title>
     <desc>Six contestants take on the million dollar challenge, including a former glider pilot, a devoted Sydney Swans fan, and a contestant told by a psychic they once sailed on the Titanic.</desc>
@@ -6065,7 +6125,7 @@ tech guru Douglas Prescott.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261203083000 +0000" stop="20261203094000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203083057 +0000" stop="20261203094042 +0000" channel="mjh-10-nsw">
     <title>Big Brother Australia</title>
     <sub-title>Episode 34</sub-title>
     <desc>Big Brother is back with a brand new house and a fresh batch of housemates. Lovable legends, big egos, epic clashes and unexpected twists. Who'll win hearts and who'll stir the pot? It's game on!</desc>
@@ -6075,7 +6135,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">16.33.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203094000 +0000" stop="20261203104000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203094042 +0000" stop="20261203103726 +0000" channel="mjh-10-nsw">
     <title>NCIS: Sydney</title>
     <sub-title>Rough Diamond</sub-title>
     <desc>The death of a former Marine wanted for murder leads the team to a sinister plot involving a disgraced journalist, one of Australia's richest men and lab-grown diamonds.</desc>
@@ -6088,7 +6148,7 @@ tech guru Douglas Prescott.</desc>
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261203104000 +0000" stop="20261203114000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203103726 +0000" stop="20261203113211 +0000" channel="mjh-10-nsw">
     <title>10's Late News</title>
     <sub-title>Thursday 3 December 2026</sub-title>
     <desc>Comprehensive coverage of local, national and international news. Plus, all the latest sport and weather.</desc>
@@ -6098,7 +6158,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">2025.233.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203114000 +0000" stop="20261203121000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203113211 +0000" stop="20261203120301 +0000" channel="mjh-10-nsw">
     <title>Sports Tonight: The Weekly Kick Off</title>
     <sub-title>Episode 39 of Season 2025</sub-title>
     <desc>Sports Tonight: The Weekly Kick-Off covers all the hits, misses, and talking points from the A-Leagues and Australia's national teams, the Matildas and Socceroos.</desc>
@@ -6108,7 +6168,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">2024.38.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203121000 +0000" stop="20261203123500 +0000" channel="mjh-10-nsw">
+  <programme start="20261203120301 +0000" stop="20261203123307 +0000" channel="mjh-10-nsw">
     <title>Two And A Half Men</title>
     <sub-title>ONE Nut Johnson</sub-title>
     <desc>Walden creates an Everyman persona and finds a woman who isn't interested in him because of his money.</desc>
@@ -6121,7 +6181,7 @@ tech guru Douglas Prescott.</desc>
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261203123500 +0000" stop="20261203130000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203123307 +0000" stop="20261203130000 +0000" channel="mjh-10-nsw">
     <title>Two And A Half Men</title>
     <sub-title>Give Santa A Tail-Hole</sub-title>
     <desc>While Walden takes a job as a Christmas tree salesman as part of his ruse, he gets a billion dollar business proposal from Mark Zuckerberg.</desc>
@@ -6134,7 +6194,7 @@ tech guru Douglas Prescott.</desc>
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261203130000 +0000" stop="20261203133000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203130000 +0000" stop="20261203133032 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 2 of Season 2019</sub-title>
     <desc>Synopsis</desc>
@@ -6144,7 +6204,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">2018.1.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203133000 +0000" stop="20261203140000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203133032 +0000" stop="20261203135937 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 158 of Season 2019</sub-title>
     <desc>Synopsis</desc>
@@ -6154,7 +6214,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">2018.157.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203140000 +0000" stop="20261203143000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203135937 +0000" stop="20261203143702 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 159 of Season 2019</sub-title>
     <desc>A show that offers a variety of product demonstrations and great deals for consumers looking to buy them.</desc>
@@ -6164,7 +6224,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">2018.158.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203143000 +0000" stop="20261203150000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203143702 +0000" stop="20261203150627 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 160 of Season 2019</sub-title>
     <desc>A show that offers a variety of product demonstrations and great deals for consumers looking to buy them.</desc>
@@ -6174,7 +6234,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">2018.159.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203150000 +0000" stop="20261203153000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203150627 +0000" stop="20261203153602 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 161 of Season 2019</sub-title>
     <desc>A show that offers a variety of product demonstrations and great deals for consumers looking to buy them.</desc>
@@ -6184,7 +6244,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">2018.160.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203153000 +0000" stop="20261203160000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203153602 +0000" stop="20261203160522 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 162 of Season 2019</sub-title>
     <desc>A show that offers a variety of product demonstrations and great deals for consumers looking to buy them.</desc>
@@ -6194,7 +6254,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">2018.161.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203160000 +0000" stop="20261203163000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203160522 +0000" stop="20261203163427 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 163 of Season 2019</sub-title>
     <desc>A show that offers a variety of product demonstrations and great deals for consumers looking to buy them.</desc>
@@ -6204,7 +6264,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">2018.162.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203163000 +0000" stop="20261203170000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203163427 +0000" stop="20261203170332 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 164 of Season 2019</sub-title>
     <desc>A show that offers a variety of product demonstrations and great deals for consumers looking to buy them.</desc>
@@ -6214,7 +6274,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">2018.163.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203170000 +0000" stop="20261203173000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203170332 +0000" stop="20261203173237 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 165 of Season 2019</sub-title>
     <desc>Synopsis</desc>
@@ -6224,7 +6284,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">2018.164.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203173000 +0000" stop="20261203180000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203173237 +0000" stop="20261203180142 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 166 of Season 2019</sub-title>
     <desc>Synopsis</desc>
@@ -6234,7 +6294,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">2018.165.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203180000 +0000" stop="20261203183000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203180142 +0000" stop="20261203183055 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 167 of Season 2019</sub-title>
     <desc>Synopsis</desc>
@@ -6244,7 +6304,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">2018.166.</episode-num>
     <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
-  <programme start="20261203183000 +0000" stop="20261203190000 +0000" channel="mjh-10-nsw">
+  <programme start="20261203183055 +0000" stop="20261203190000 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 168 of Season 2019</sub-title>
     <desc>Synopsis</desc>
@@ -6266,7 +6326,7 @@ tech guru Douglas Prescott.</desc>
   </programme>
   <programme start="20261203193000 +0000" stop="20261203200000 +0000" channel="mjh-10-nsw">
     <title>The Bold and the Beautiful</title>
-    <sub-title>Episode 9916 of Season 2026</sub-title>
+    <sub-title>Episode 9916</sub-title>
     <desc>The Forresters gather for Thanksgiving.</desc>
     <category>Drama</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/2cab0061481dfd0cb327/image" />
@@ -8792,45 +8852,6 @@ tech guru Douglas Prescott.</desc>
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261203010000 +0000" stop="20261203013000 +0000" channel="mjh-sbs-sbst">
-    <title>BBC News At Ten</title>
-    <sub-title>Thursday 3 December 2026</sub-title>
-    <desc>The latest national and international news stories from the BBC News team from London, UK, in English.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/973de3d3d31e29cbf584/image" />
-    <episode-num system="SxxExx">S2026E1203</episode-num>
-    <episode-num system="xmltv_ns">2025.1202.</episode-num>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203013000 +0000" stop="20261203020000 +0000" channel="mjh-sbs-sbst">
-    <title>France 24 International News</title>
-    <sub-title>France 24 International SBS Midday</sub-title>
-    <desc>International news and current affairs television from Paris, offering a French perspective on world events, in English.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/d40dc6e1850d68b34a79/image" />
-    <episode-num system="SxxExx">S2026E1203</episode-num>
-    <episode-num system="xmltv_ns">2025.1202.</episode-num>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203020000 +0000" stop="20261203030000 +0000" channel="mjh-sbs-sbst">
-    <title>PBS News Hour</title>
-    <sub-title>Thursday 3 December 2026</sub-title>
-    <desc>Reviews and analysis of the day's news, presented by Amna Nawaz and Geoff Bennett for the Public Broadcasting Service (PBS) in the United States.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e2f5638e1dbb76126670/image" />
-    <episode-num system="SxxExx">S2026E1203</episode-num>
-    <episode-num system="xmltv_ns">2025.1202.</episode-num>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203030000 +0000" stop="20261203030500 +0000" channel="mjh-sbs-sbst">
-    <title>La Echolalia</title>
-    <desc>An experimental journey into the rhythmic, haunting world of Echolalia - an echo-speech symptom often linked to Autism - exploring thought patterns through stylised imagery and spoken word.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/0c414af1fb073ef96942/image" />
-    <rating>
-      <value>G</value>
-    </rating>
-  </programme>
   <programme start="20261203030500 +0000" stop="20261203031500 +0000" channel="mjh-sbs-sbst">
     <title>Theatricality</title>
     <desc>A documentary exploring young actors from a local community theatre, revealing their aspirations, challenges, and views on performance, creativity, and life in the arts through candid interviews.</desc>
@@ -10085,16 +10106,16 @@ tech guru Douglas Prescott.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261206125500 +0000" stop="20261206144500 +0000" channel="mjh-sbs-sbst">
-    <title>This Is Joan Collins</title>
-    <desc>A feature-length documentary about the extraordinary life of Joan Collins. From the glitz and glamour of Hollywood's Golden Age to a decade-defining role in the television phenomenon Dynasty.</desc>
+  <programme start="20261206125500 +0000" stop="20261206142500 +0000" channel="mjh-sbs-sbst">
+    <title>My Generation</title>
+    <desc>Painstakingly assembled over the last six years, British film icon Michael Caine tells the vivid and inspiring story of his personal journey through 1960s London.</desc>
     <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/645727becbd7370e7ef9/image" />
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/6226c08276c23e07cbe2/image" />
     <rating>
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261206144500 +0000" stop="20261206161000 +0000" channel="mjh-sbs-sbst">
+  <programme start="20261206142500 +0000" stop="20261206155500 +0000" channel="mjh-sbs-sbst">
     <title>The 2010s</title>
     <sub-title>Peak TV</sub-title>
     <desc>Press 'play' on a new era of ground-breaking television, ushering in new types of storytelling from new creators driven by a new type of competition: the streaming service wars.</desc>
@@ -10107,7 +10128,7 @@ tech guru Douglas Prescott.</desc>
       <value>MA 15+</value>
     </rating>
   </programme>
-  <programme start="20261206161000 +0000" stop="20261206170000 +0000" channel="mjh-sbs-sbst">
+  <programme start="20261206155500 +0000" stop="20261206164000 +0000" channel="mjh-sbs-sbst">
     <title>The 2010s</title>
     <sub-title>Music On Demand</sub-title>
     <desc>Music in the 2010s underwent massive change. The rise of streaming services like Spotify radically transformed the landscape, at once reviving a record industry that had been torn by pirating services</desc>
@@ -10120,7 +10141,7 @@ tech guru Douglas Prescott.</desc>
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="mjh-sbs-sbst">
+  <programme start="20261206164000 +0000" stop="20261206174000 +0000" channel="mjh-sbs-sbst">
     <title>Untold Arctic Wars</title>
     <sub-title>Frozen Hell</sub-title>
     <desc>After World War I, Europe is in disarray. An alliance between Germany and the Soviet Union launches WWII. This also marks the beginning of an Arctic war, with Finland setting the stage of Act I.</desc>
@@ -10131,6 +10152,19 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="original-air-date">2026-12-06</episode-num>
     <rating>
       <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261206174000 +0000" stop="20261206180000 +0000" channel="mjh-sbs-sbst">
+    <title>Bamay</title>
+    <sub-title>Walpiri Country - Tanami Desert</sub-title>
+    <desc>This episode of Bamay showcases beautiful Arrernte and Warlpiri Country - with locations such as Mparntwe Alice Springs and the Ellery Creek Big Hole.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/bff1d72df919a64bf989/image" />
+    <episode-num system="SxxExx">S02E18</episode-num>
+    <episode-num system="xmltv_ns">1.17.</episode-num>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+    <rating>
+      <value>G</value>
     </rating>
   </programme>
   <programme start="20261206180000 +0000" stop="20261206181500 +0000" channel="mjh-sbs-sbst">
@@ -10314,7 +10348,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">3.9.</episode-num>
     <episode-num system="original-air-date">2026-12-07</episode-num>
     <rating>
-      <value>PG</value>
+      <value>G</value>
     </rating>
   </programme>
   <programme start="20261207011000 +0000" stop="20261207013000 +0000" channel="mjh-sbs-sbst">
@@ -11376,7 +11410,7 @@ tech guru Douglas Prescott.</desc>
     <episode-num system="xmltv_ns">0.2.</episode-num>
     <episode-num system="original-air-date">2026-12-09</episode-num>
     <rating>
-      <value>PG</value>
+      <value>G</value>
     </rating>
   </programme>
   <programme start="20261209102000 +0000" stop="20261209111500 +0000" channel="mjh-sbs-sbst">
@@ -11640,16 +11674,6 @@ tech guru Douglas Prescott.</desc>
     <rating>
       <value>PG</value>
     </rating>
-  </programme>
-  <programme start="20261203010000 +0000" stop="20261203020000 +0000" channel="mjh-abc-news">
-    <title>ABC News At Noon</title>
-    <sub-title>Thursday 3 December 2026</sub-title>
-    <desc>The leading news at lunchtime. Ros Childs brings you the day's top stories and the latest news as it unfolds, with reporters in the community across Australia and around the world reporting on the issues that matter to you.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/52a56d42b326025bbce9/image" />
-    <episode-num system="SxxExx">S2026E241</episode-num>
-    <episode-num system="xmltv_ns">2025.240.</episode-num>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
   </programme>
   <programme start="20261203020000 +0000" stop="20261203040000 +0000" channel="mjh-abc-news">
     <title>ABC News Day</title>
