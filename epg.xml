@@ -44,7 +44,7 @@
   <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="mjh-abc-act">
     <title>ABC News Mornings</title>
     <sub-title>Friday 18 December 2026</sub-title>
-    <desc>Stay in the know with what's happening this morning. ABC News brings you up-to-the-minute news to fuel your daily conversations so you can stay connected and follow the discussion across the day. Presented by Fauziah Ibrahim.</desc>
+    <desc>Fauziah Ibrahim brings you the top stories and latest news this morning including the final report from the Royal Commission on Antisemitism and Social Cohesion, plus the Second Cricket Test between Australia and New Zealand.</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/fec13483c7743e80746b/image" />
     <episode-num system="SxxExx">S2026E252</episode-num>
@@ -93,7 +93,7 @@
   <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="mjh-abc-act">
     <title>ABC News At Noon</title>
     <sub-title>Friday 18 December 2026</sub-title>
-    <desc>The leading news at lunchtime. Ros Childs brings you the day's top stories and the latest news as it unfolds, with reporters in the community across Australia and around the world reporting on the issues that matter to you.</desc>
+    <desc>Kathryn Robinson brings you the day's top stories and latest news as it unfolds. The Royal Commission on Antisemitism and Social Cohesion deliver its final report today, we bring you community and political reaction.</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/52a56d42b326025bbce9/image" />
     <episode-num system="SxxExx">S2026E252</episode-num>
@@ -525,7 +525,7 @@
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261219112000 +0000" stop="20261219120500 +0000" channel="mjh-abc-act">
+  <programme start="20261219112000 +0000" stop="20261219121000 +0000" channel="mjh-abc-act">
     <title>Darby And Joan</title>
     <sub-title>Episode 3</sub-title>
     <desc>Joan's estranged sister, Max, invites her and Jack to an island resort, but when a guest is kidnapped, the sisters must work together to find him.</desc>
@@ -538,7 +538,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261219120500 +0000" stop="20261219125500 +0000" channel="mjh-abc-act">
+  <programme start="20261219121000 +0000" stop="20261219125500 +0000" channel="mjh-abc-act">
     <title>After the Party</title>
     <sub-title>Episode 4</sub-title>
     <desc>When a new accusation against Phil surfaces, Grace is terrified that he will abandon her again while Penny's behaviour goes from bad to worse.</desc>
@@ -1085,6 +1085,9 @@ Kong flu.</desc>
     <episode-num system="SxxExx">S2026E1221</episode-num>
     <episode-num system="xmltv_ns">2025.1220.</episode-num>
     <episode-num system="original-air-date">2026-12-21</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
   </programme>
   <programme start="20261221093000 +0000" stop="20261221102000 +0000" channel="mjh-abc-act">
     <title>Guy Montgomery's Guy Mont Spelling Bee</title>
@@ -1102,7 +1105,7 @@ Kong flu.</desc>
   <programme start="20261221102000 +0000" stop="20261221105000 +0000" channel="mjh-abc-act">
     <title>If You're Listening</title>
     <sub-title>The Year Trump Escaped The Zoo</sub-title>
-    <desc>In his first term, Donald Trump felt like a tiger trapped in a zoo, caged by generals, courts and his cabinet. In his second, he fired the zookeepers and ran wild. Now rather than a predator he looks like a cornered animal.</desc>
+    <desc>Trump spent his first term caged by zookeepers. In his second, he escaped into the jungle. and it's been kinda messy: a Venezuela raid, a backfiring Iran war, a blockade, soaring prices and a midterm landslide loss. (Final)</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/ae3c131d1596774bfb45/image" />
     <episode-num system="SxxExx">S2026E52</episode-num>
@@ -1118,7 +1121,7 @@ Kong flu.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261221115000 +0000" stop="20261221133000 +0000" channel="mjh-abc-act">
+  <programme start="20261221115000 +0000" stop="20261221132500 +0000" channel="mjh-abc-act">
     <title>Paul Kelly: Stories of Me</title>
     <desc>This documentary charts the remarkable life of one of Australia's most beloved singer-songwriters. For almost 40 years, in over 350 songs, Paul Kelly has been mapping out the Australian landscape and its people.</desc>
     <category>Special Interest</category>
@@ -1127,7 +1130,7 @@ Kong flu.</desc>
       <value>MA 15+</value>
     </rating>
   </programme>
-  <programme start="20261221133000 +0000" stop="20261221141000 +0000" channel="mjh-abc-act">
+  <programme start="20261221132500 +0000" stop="20261221141000 +0000" channel="mjh-abc-act">
     <title>Murdoch Mysteries</title>
     <sub-title>Shadows Are Falling</sub-title>
     <desc>Murdoch and Ogden must put aside dealing with a personal matter when Nate Desmond is charged with murder.</desc>
@@ -1259,6 +1262,9 @@ Kong flu.</desc>
     <episode-num system="SxxExx">S2026E1222</episode-num>
     <episode-num system="xmltv_ns">2025.1221.</episode-num>
     <episode-num system="original-air-date">2026-12-22</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
   </programme>
   <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="mjh-abc-act">
     <title>ABC News At Noon</title>
@@ -1678,9 +1684,12 @@ Kong flu.</desc>
   </programme>
   <programme start="20261223083000 +0000" stop="20261223090500 +0000" channel="mjh-abc-act">
     <title>Hard Quiz Battle of the Networks 2026</title>
-    <desc>The Battle of the Networks returns as big-time small screen stars Sam Mac, Lisa Millar, Leila McKinnon and Grant Denyer take to the podiums to face the facts for their home channel's honour. It's must-see TV!</desc>
+    <desc>The Battle of the Networks returns as big-time small-screen stars Sam Mac, Lisa Millar, Leila McKinnon and Grant Denyer take to the podiums to face the facts for their home channel's honour. It's must-see TV!</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/61d0b12255b73f0f7c9a/image" />
+    <episode-num system="SxxExx">S2026E1223</episode-num>
+    <episode-num system="xmltv_ns">2025.1222.</episode-num>
+    <episode-num system="original-air-date">2026-12-23</episode-num>
     <rating>
       <value>PG</value>
     </rating>
@@ -1842,9 +1851,12 @@ Kong flu.</desc>
   </programme>
   <programme start="20261223223000 +0000" stop="20261223230000 +0000" channel="mjh-abc-act">
     <title>Hard Quiz Battle of the Networks 2026</title>
-    <desc>The Battle of the Networks returns as big-time small screen stars Sam Mac, Lisa Millar, Leila McKinnon and Grant Denyer take to the podiums to face the facts for their home channel's honour. It's must-see TV!</desc>
+    <desc>The Battle of the Networks returns as big-time small-screen stars Sam Mac, Lisa Millar, Leila McKinnon and Grant Denyer take to the podiums to face the facts for their home channel's honour. It's must-see TV!</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/61d0b12255b73f0f7c9a/image" />
+    <episode-num system="SxxExx">S2026E1223</episode-num>
+    <episode-num system="xmltv_ns">2025.1222.</episode-num>
+    <episode-num system="original-air-date">2026-12-23</episode-num>
     <rating>
       <value>PG</value>
     </rating>
@@ -1984,7 +1996,7 @@ Kong flu.</desc>
   </programme>
   <programme start="20261218093400 +0000" stop="20261218121900 +0000" channel="mjh-channel-9-nsw">
     <title>Harry Potter And The Prisoner Of Azkaban</title>
-    <desc>In Harry Potter and the Prisoner of Azkaban, Harry, Ron and Hermione, return for their third year at Hogwarts, where they are forced to face an escaped prisoner, Sirius Black.</desc>
+    <desc>In Harry Potter and the Prisoner of Azkaban, Harry, Ron, and Hermione, return for their third year at Hogwarts, where they are forced to face an escaped prisoner, Sirius Black.</desc>
     <category>Drama</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/2b684c33e2a7971b40c1/image" />
     <rating>
@@ -2918,7 +2930,7 @@ Kong flu.</desc>
   </programme>
   <programme start="20261221102500 +0000" stop="20261221121700 +0000" channel="mjh-channel-9-nsw">
     <title>Elf</title>
-    <desc>A modern day Christmas tale...Clumsy Buddy, a human raised as an elf is sent to the U.S. in search of his true identity after nearly bringing Santa's operation to a catastrophic standstill due to his size. Starring Will Ferrell and Edward Asner.</desc>
+    <desc>Buddy, a human raised as an elf, is sent to the US in search of his true identity after nearly bringing Santa's operation to a catastrophic standstill due to his size.</desc>
     <category>Comedy</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/01e4816e193d12c323d1/image" />
     <rating>
@@ -3232,7 +3244,7 @@ Kong flu.</desc>
   <programme start="20261222122700 +0000" stop="20261222131100 +0000" channel="mjh-channel-9-nsw">
     <title>Pretty Hard Cases</title>
     <sub-title>Ritz</sub-title>
-    <desc>With Sam's promotion on the line; Sam and Kelly stake out an auto body shop, hoping to reel in Stockwood's last big fish.</desc>
+    <desc>A car with a secret compartment helps Sam and Kelly narrow in on Tiggy's operation, as Sam races against the clock to snag both Randy Bowen and her promotion.</desc>
     <category>Drama</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/5fd105d8a78ff7356dc6/image" />
     <episode-num system="SxxExx">S01E07</episode-num>
@@ -5134,55 +5146,6 @@ prizes for some lucky contestants.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217190000 +0000" stop="20261217193000 +0000" channel="mjh-10-nsw">
-    <title>Entertainment Tonight</title>
-    <sub-title>Episode 67 of Season 46</sub-title>
-    <desc>Still the gold standard in entertainment news, ET delivers daily exclusives, red carpet coverage, and celebrity interviews.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/c9a063d6a3ec7d4a43bd/image" />
-    <episode-num system="SxxExx">S46E67</episode-num>
-    <episode-num system="xmltv_ns">45.66.</episode-num>
-    <episode-num system="original-air-date">2026-12-17</episode-num>
-  </programme>
-  <programme start="20261217193000 +0000" stop="20261217200000 +0000" channel="mjh-10-nsw">
-    <title>The Bold and the Beautiful</title>
-    <sub-title>Episode 9926 of Season 2026</sub-title>
-    <desc>Sheila yearns to be close to Finn. Li delivers a warning.</desc>
-    <category>Drama</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/2cab0061481dfd0cb327/image" />
-    <episode-num system="SxxExx">S2026E9926</episode-num>
-    <episode-num system="xmltv_ns">2025.9925.</episode-num>
-    <episode-num system="original-air-date">2026-12-17</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217200000 +0000" stop="20261217203000 +0000" channel="mjh-10-nsw">
-    <title>Deal Or No Deal</title>
-    <sub-title>Episode 57 of Season 2</sub-title>
-    <desc>Jonathan loves his lawn. He dreams of buying a top of the line mower and taking his wife to the USA for a white Christmas, though someone will need to mind the lawn while they are away.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/47dca8ad1f42e971064d/image" />
-    <episode-num system="SxxExx">S02E57</episode-num>
-    <episode-num system="xmltv_ns">1.56.</episode-num>
-    <episode-num system="original-air-date">2026-12-17</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme start="20261217203000 +0000" stop="20261217210000 +0000" channel="mjh-10-nsw">
-    <title>Farm to Fork</title>
-    <sub-title>Episode 34</sub-title>
-    <desc>Chefs travel across Australia seeking fresh local produce to create inspiring home recipes.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/4ffaa063faca3297c1a2/image" />
-    <episode-num system="SxxExx">S08E34</episode-num>
-    <episode-num system="xmltv_ns">7.33.</episode-num>
-    <episode-num system="original-air-date">2026-12-17</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-  </programme>
   <programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="mjh-10-nsw">
     <title>Lingo</title>
     <sub-title>Episode 43</sub-title>
@@ -6209,7 +6172,7 @@ prizes for some lucky contestants.</desc>
     <episode-num system="xmltv_ns">2025.204.</episode-num>
     <episode-num system="original-air-date">2026-12-20</episode-num>
   </programme>
-  <programme start="20261220122000 +0000" stop="20261220133000 +0000" channel="mjh-10-nsw">
+  <programme start="20261220122000 +0000" stop="20261220130000 +0000" channel="mjh-10-nsw">
     <title>NCIS</title>
     <sub-title>Empty Nest</sub-title>
     <desc>NCIS searches for a missing undercover agent in the midst of an active hostage situation.</desc>
@@ -6221,6 +6184,16 @@ prizes for some lucky contestants.</desc>
     <rating>
       <value>M</value>
     </rating>
+  </programme>
+  <programme start="20261220130000 +0000" stop="20261220133000 +0000" channel="mjh-10-nsw">
+    <title>Home Shopping</title>
+    <sub-title>Episode 2 of Season 2019</sub-title>
+    <desc>Synopsis</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2a664e885371d10cd12e/image" />
+    <episode-num system="SxxExx">S2019E02</episode-num>
+    <episode-num system="xmltv_ns">2018.1.</episode-num>
+    <episode-num system="original-air-date">2026-12-20</episode-num>
   </programme>
   <programme start="20261220133000 +0000" stop="20261220140000 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
@@ -6504,9 +6477,6 @@ prizes for some lucky contestants.</desc>
     <episode-num system="SxxExx">S04E01</episode-num>
     <episode-num system="xmltv_ns">3.0.</episode-num>
     <episode-num system="original-air-date">2026-12-21</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
   </programme>
   <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="mjh-10-nsw">
     <title>Lingo</title>
@@ -6803,9 +6773,6 @@ prizes for some lucky contestants.</desc>
     <episode-num system="SxxExx">S04E01</episode-num>
     <episode-num system="xmltv_ns">3.0.</episode-num>
     <episode-num system="original-air-date">2026-12-21</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
   </programme>
   <programme start="20261221230000 +0000" stop="20261221233000 +0000" channel="mjh-10-nsw">
     <title>Good Chef Bad Chef</title>
@@ -6943,12 +6910,12 @@ prizes for some lucky contestants.</desc>
   </programme>
   <programme start="20261222073000 +0000" stop="20261222080000 +0000" channel="mjh-10-nsw">
     <title>Deal Or No Deal</title>
-    <sub-title>Episode 194</sub-title>
-    <desc>Rima is a ball of energy and who won't be intimidated by The Banker. She wants to help her sister achieve her dream of going to France. Can Rima hold her nerve and beat The Banker?</desc>
+    <sub-title>Episode 192 of Season 1</sub-title>
+    <desc>This Christmas special sees Carmen wanting to flood her house with more Christmas lights! The hubby isn't fully on board and quite frankly, neither is our Banker, The Grinch!</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/47dca8ad1f42e971064d/image" />
-    <episode-num system="SxxExx">S02E194</episode-num>
-    <episode-num system="xmltv_ns">1.193.</episode-num>
+    <episode-num system="SxxExx">S01E192</episode-num>
+    <episode-num system="xmltv_ns">0.191.</episode-num>
     <episode-num system="original-air-date">2026-12-22</episode-num>
     <rating>
       <value>G</value>
@@ -7160,12 +7127,12 @@ prizes for some lucky contestants.</desc>
   </programme>
   <programme start="20261222200000 +0000" stop="20261222203000 +0000" channel="mjh-10-nsw">
     <title>Deal Or No Deal</title>
-    <sub-title>Episode 194</sub-title>
-    <desc>Rima is a ball of energy and who won't be intimidated by The Banker. She wants to help her sister achieve her dream of going to France. Can Rima hold her nerve and beat The Banker?</desc>
+    <sub-title>Episode 192 of Season 1</sub-title>
+    <desc>This Christmas special sees Carmen wanting to flood her house with more Christmas lights! The hubby isn't fully on board and quite frankly, neither is our Banker, The Grinch!</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/47dca8ad1f42e971064d/image" />
-    <episode-num system="SxxExx">S02E194</episode-num>
-    <episode-num system="xmltv_ns">1.193.</episode-num>
+    <episode-num system="SxxExx">S01E192</episode-num>
+    <episode-num system="xmltv_ns">0.191.</episode-num>
     <episode-num system="original-air-date">2026-12-22</episode-num>
     <rating>
       <value>G</value>
@@ -7619,46 +7586,6 @@ prizes for some lucky contestants.</desc>
     <rating>
       <value>G</value>
     </rating>
-  </programme>
-  <programme start="20261217190000 +0000" stop="20261217193000 +0000" channel="mjh-sbs-sbst">
-    <title>DW English News</title>
-    <sub-title>Morning</sub-title>
-    <desc>News and analysis of the top international and European news and current affairs from Berlin, in English.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e8356d46837ed60d729f/image" />
-    <episode-num system="SxxExx">S2026E4012026</episode-num>
-    <episode-num system="xmltv_ns">2025.4012025.</episode-num>
-    <episode-num system="original-air-date">2026-12-17</episode-num>
-  </programme>
-  <programme start="20261217193000 +0000" stop="20261217200000 +0000" channel="mjh-sbs-sbst">
-    <title>Al Jazeera News</title>
-    <sub-title>Friday 18 December 2026</sub-title>
-    <desc>News via satellite from Al Jazeera Satellite Network, Qatar, in English.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/070d549de0a0335fd894/image" />
-    <episode-num system="SxxExx">S2026E1217</episode-num>
-    <episode-num system="xmltv_ns">2025.1216.</episode-num>
-    <episode-num system="original-air-date">2026-12-17</episode-num>
-  </programme>
-  <programme start="20261217200000 +0000" stop="20261217203000 +0000" channel="mjh-sbs-sbst">
-    <title>BBC News At Six</title>
-    <sub-title>Friday 18 December 2026</sub-title>
-    <desc>The latest national and international news stories from the BBC News team from London, UK, in English.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/db6e0c4dd80909e96abb/image" />
-    <episode-num system="SxxExx">S2026E1217</episode-num>
-    <episode-num system="xmltv_ns">2025.1216.</episode-num>
-    <episode-num system="original-air-date">2026-12-17</episode-num>
-  </programme>
-  <programme start="20261217203000 +0000" stop="20261217210000 +0000" channel="mjh-sbs-sbst">
-    <title>France 24 English News</title>
-    <sub-title>Morning First Edition</sub-title>
-    <desc>International news and current affairs television from Paris, offering a French perspective on world events, in English.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/d366287b72d9f309557d/image" />
-    <episode-num system="SxxExx">S2026E1217</episode-num>
-    <episode-num system="xmltv_ns">2025.1216.</episode-num>
-    <episode-num system="original-air-date">2026-12-17</episode-num>
   </programme>
   <programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="mjh-sbs-sbst">
     <title>DD India News Hour</title>
@@ -10205,7 +10132,7 @@ prizes for some lucky contestants.</desc>
   <programme start="20261217220000 +0000" stop="20261218010000 +0000" channel="mjh-abc-news">
     <title>ABC News Mornings</title>
     <sub-title>Friday 18 December 2026</sub-title>
-    <desc>Stay in the know with what's happening this morning. ABC News brings you up-to-the-minute news to fuel your daily conversations so you can stay connected and follow the discussion across the day. Presented by Fauziah Ibrahim.</desc>
+    <desc>Fauziah Ibrahim brings you the top stories and latest news this morning including the final report from the Royal Commission on Antisemitism and Social Cohesion, plus the Second Cricket Test between Australia and New Zealand.</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/fec13483c7743e80746b/image" />
     <episode-num system="SxxExx">S2026E252</episode-num>
@@ -10215,7 +10142,7 @@ prizes for some lucky contestants.</desc>
   <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="mjh-abc-news">
     <title>ABC News At Noon</title>
     <sub-title>Friday 18 December 2026</sub-title>
-    <desc>The leading news at lunchtime. Ros Childs brings you the day's top stories and the latest news as it unfolds, with reporters in the community across Australia and around the world reporting on the issues that matter to you.</desc>
+    <desc>Kathryn Robinson brings you the day's top stories and latest news as it unfolds. The Royal Commission on Antisemitism and Social Cohesion deliver its final report today, we bring you community and political reaction.</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/52a56d42b326025bbce9/image" />
     <episode-num system="SxxExx">S2026E252</episode-num>
@@ -10225,7 +10152,7 @@ prizes for some lucky contestants.</desc>
   <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="mjh-abc-news">
     <title>ABC News Day</title>
     <sub-title>Friday 18 December 2026</sub-title>
-    <desc>The home of breaking news, rolling coverage and live updates on the day's top stories. Stay in the know throughout the afternoon as Kathryn Robinson brings you the latest news and analysis from reporters and guests.</desc>
+    <desc>Kathryn Robinson brings you this afternoon's top stories and latest news including the final report from the Royal Commission on Antisemitism and Social Cohesion plus the Second Cricket Test between Australia and New Zealand.</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/181525172fa62d511612/image" />
     <episode-num system="SxxExx">S2026E252</episode-num>
@@ -10235,7 +10162,7 @@ prizes for some lucky contestants.</desc>
   <programme start="20261218040000 +0000" stop="20261218050000 +0000" channel="mjh-abc-news">
     <title>ABC News Afternoons</title>
     <sub-title>Friday 18 December 2026</sub-title>
-    <desc>Wherever you are stay in touch with ABC News through the day. We have reporters in more places, to tell you what's happening. Kathryn Robinson brings you the latest news and information, interviews and live reports.</desc>
+    <desc>Kathryn Robinson brings you the top stories and latest news this afternoon including the final report from the Royal Commission on Antisemitism and Social Cohesion plus Australia v New Zealand in the Second Cricket Test.</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/a5d35ffbdce520ecb8c0/image" />
     <episode-num system="SxxExx">S2026E252</episode-num>
@@ -10255,7 +10182,7 @@ prizes for some lucky contestants.</desc>
   <programme start="20261218070000 +0000" stop="20261218080000 +0000" channel="mjh-abc-news">
     <title>ABC News Hour</title>
     <sub-title>Friday 18 December 2026</sub-title>
-    <desc>Joe O'Brien presents the day's top stories and the latest news. From your neighbourhood, across Australia and around the globe, ABC News has reporters following the stories that matter so you can stay in the know.</desc>
+    <desc>Joe O'Brien brings you the day's top stories and latest news including the final report from the Royal Commission on Antisemitism and Social Cohesion plus Australia v New Zealand in the Second Cricket Test in Adelaide.</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/7eced9893493e053b66f/image" />
     <episode-num system="SxxExx">S2026E252</episode-num>
@@ -10295,7 +10222,7 @@ prizes for some lucky contestants.</desc>
   <programme start="20261218093000 +0000" stop="20261218100000 +0000" channel="mjh-abc-news">
     <title>If You're Listening</title>
     <sub-title>The Year Trump Escaped The Zoo</sub-title>
-    <desc>In his first term, Donald Trump felt like a tiger trapped in a zoo, caged by generals, courts and his cabinet. In his second, he fired the zookeepers and ran wild. Now rather than a predator he looks like a cornered animal.</desc>
+    <desc>Trump spent his first term caged by zookeepers. In his second, he escaped into the jungle. and it's been kinda messy: a Venezuela raid, a backfiring Iran war, a blockade, soaring prices and a midterm landslide loss. (Final)</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/ae3c131d1596774bfb45/image" />
     <episode-num system="SxxExx">S2026E52</episode-num>
@@ -10362,7 +10289,7 @@ prizes for some lucky contestants.</desc>
     <episode-num system="xmltv_ns">2025.0.</episode-num>
     <episode-num system="original-air-date">2026-12-18</episode-num>
   </programme>
-  <programme start="20261218130000 +0000" stop="20261218131500 +0000" channel="mjh-abc-news">
+  <programme start="20261218130000 +0000" stop="20261218131600 +0000" channel="mjh-abc-news">
     <title>ABC Late News</title>
     <sub-title>Saturday 19 December 2026</sub-title>
     <desc>End your day with the latest on the day's top stories. ABC News has reporters across Australia and around the globe to uncover what's happening and why it matters. Presented by Craig Smart in Perth.</desc>
@@ -10372,10 +10299,10 @@ prizes for some lucky contestants.</desc>
     <episode-num system="xmltv_ns">2025.251.</episode-num>
     <episode-num system="original-air-date">2026-12-18</episode-num>
   </programme>
-  <programme start="20261218131500 +0000" stop="20261218134500 +0000" channel="mjh-abc-news">
+  <programme start="20261218131600 +0000" stop="20261218134500 +0000" channel="mjh-abc-news">
     <title>If You're Listening</title>
     <sub-title>The Year Trump Escaped The Zoo</sub-title>
-    <desc>In his first term, Donald Trump felt like a tiger trapped in a zoo, caged by generals, courts and his cabinet. In his second, he fired the zookeepers and ran wild. Now rather than a predator he looks like a cornered animal.</desc>
+    <desc>Trump spent his first term caged by zookeepers. In his second, he escaped into the jungle. and it's been kinda messy: a Venezuela raid, a backfiring Iran war, a blockade, soaring prices and a midterm landslide loss. (Final)</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/ae3c131d1596774bfb45/image" />
     <episode-num system="SxxExx">S2026E52</episode-num>
@@ -10575,8 +10502,8 @@ prizes for some lucky contestants.</desc>
   </programme>
   <programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="mjh-abc-news">
     <title>The Regions</title>
-    <sub-title>Best Of 2026</sub-title>
-    <desc>This summer, Amy Culpitt takes a look back at some of the ABC's best regional stories from 2026 - bringing you what's going on in the outback, remote, rural and country towns as well as major regional and provincial cities.</desc>
+    <sub-title>Summer Series (Part 1)</sub-title>
+    <desc>A push to grow more coffee beans in our own backyard, the unbreakable bond between farmers and their dogs forged over a lifetime on the land, and we meet the players still strapping on footy boots beyond their playing prime.</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/ea80c894f5c3d4f86886/image" />
     <episode-num system="SxxExx">S2026E47</episode-num>
@@ -10616,7 +10543,7 @@ prizes for some lucky contestants.</desc>
   <programme start="20261219033000 +0000" stop="20261219040000 +0000" channel="mjh-abc-news">
     <title>If You're Listening</title>
     <sub-title>The Year Trump Escaped The Zoo</sub-title>
-    <desc>In his first term, Donald Trump felt like a tiger trapped in a zoo, caged by generals, courts and his cabinet. In his second, he fired the zookeepers and ran wild. Now rather than a predator he looks like a cornered animal.</desc>
+    <desc>Trump spent his first term caged by zookeepers. In his second, he escaped into the jungle. and it's been kinda messy: a Venezuela raid, a backfiring Iran war, a blockade, soaring prices and a midterm landslide loss. (Final)</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/ae3c131d1596774bfb45/image" />
     <episode-num system="SxxExx">S2026E52</episode-num>
@@ -10695,7 +10622,7 @@ prizes for some lucky contestants.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261219070000 +0000" stop="20261219073300 +0000" channel="mjh-abc-news">
+  <programme start="20261219070000 +0000" stop="20261219073200 +0000" channel="mjh-abc-news">
     <title>ABC Evening News</title>
     <sub-title>Saturday 19 December 2026</sub-title>
     <desc>For the latest news as it happens ABC News is the home of breaking news, compelling stories and original reporting. Meredith Sheehan presents the day's top stories and updated news from across Australia and around the globe.</desc>
@@ -10705,7 +10632,7 @@ prizes for some lucky contestants.</desc>
     <episode-num system="xmltv_ns">2025.100.</episode-num>
     <episode-num system="original-air-date">2026-12-19</episode-num>
   </programme>
-  <programme start="20261219073300 +0000" stop="20261219080000 +0000" channel="mjh-abc-news">
+  <programme start="20261219073200 +0000" stop="20261219080000 +0000" channel="mjh-abc-news">
     <title>Expanse: Disappearing in the Devil's Triangle</title>
     <sub-title>The Theories</sub-title>
     <desc>A manhunt unfolds out where flight VH-MDX vanished decades ago - could a murderer hold clues to the mystery? Or has the plane never been found because everyone has been looking in the wrong spot? (Final)</desc>
@@ -10794,7 +10721,7 @@ prizes for some lucky contestants.</desc>
   <programme start="20261219113000 +0000" stop="20261219120000 +0000" channel="mjh-abc-news">
     <title>If You're Listening</title>
     <sub-title>The Year Trump Escaped The Zoo</sub-title>
-    <desc>In his first term, Donald Trump felt like a tiger trapped in a zoo, caged by generals, courts and his cabinet. In his second, he fired the zookeepers and ran wild. Now rather than a predator he looks like a cornered animal.</desc>
+    <desc>Trump spent his first term caged by zookeepers. In his second, he escaped into the jungle. and it's been kinda messy: a Venezuela raid, a backfiring Iran war, a blockade, soaring prices and a midterm landslide loss. (Final)</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/ae3c131d1596774bfb45/image" />
     <episode-num system="SxxExx">S2026E52</episode-num>
@@ -10831,7 +10758,7 @@ prizes for some lucky contestants.</desc>
     <episode-num system="xmltv_ns">2025.100.</episode-num>
     <episode-num system="original-air-date">2026-12-19</episode-num>
   </programme>
-  <programme start="20261219131500 +0000" stop="20261219134400 +0000" channel="mjh-abc-news">
+  <programme start="20261219131500 +0000" stop="20261219134500 +0000" channel="mjh-abc-news">
     <title>Embedded</title>
     <sub-title>Episode 1 of Season 2026</sub-title>
     <desc>An Australia-wide journey into extraordinary communities, uncovering hidden stories, unique characters and the people keeping culture, country and connection alive.</desc>
@@ -10841,7 +10768,7 @@ prizes for some lucky contestants.</desc>
     <episode-num system="xmltv_ns">2025.0.</episode-num>
     <episode-num system="original-air-date">2026-12-19</episode-num>
   </programme>
-  <programme start="20261219134400 +0000" stop="20261219141400 +0000" channel="mjh-abc-news">
+  <programme start="20261219134500 +0000" stop="20261219141600 +0000" channel="mjh-abc-news">
     <title>Heywire</title>
     <sub-title>2026 Winners Special</sub-title>
     <desc>Discover the voices of young Australians as they share powerful, lived experiences from life in regional communities. Isaac Muller presents stories from the 2026 Heywire project celebrating resilience, creativity and spirit.</desc>
@@ -10851,7 +10778,7 @@ prizes for some lucky contestants.</desc>
     <episode-num system="xmltv_ns">2025.12.</episode-num>
     <episode-num system="original-air-date">2026-12-19</episode-num>
   </programme>
-  <programme start="20261219141400 +0000" stop="20261219143100 +0000" channel="mjh-abc-news">
+  <programme start="20261219141600 +0000" stop="20261219143100 +0000" channel="mjh-abc-news">
     <title>ABC News Overnight</title>
     <sub-title>Sunday 20 December 2026</sub-title>
     <desc>The final word on the day's top stories, with the latest news and updated information from Australia's most trusted source of independent news. Presented by Meredith Sheehan.</desc>
@@ -11007,8 +10934,8 @@ prizes for some lucky contestants.</desc>
   </programme>
   <programme start="20261219193000 +0000" stop="20261219200000 +0000" channel="mjh-abc-news">
     <title>The Regions</title>
-    <sub-title>Best Of 2026</sub-title>
-    <desc>This summer, Amy Culpitt takes a look back at some of the ABC's best regional stories from 2026 - bringing you what's going on in the outback, remote, rural and country towns as well as major regional and provincial cities.</desc>
+    <sub-title>Summer Series (Part 1)</sub-title>
+    <desc>A push to grow more coffee beans in our own backyard, the unbreakable bond between farmers and their dogs forged over a lifetime on the land, and we meet the players still strapping on footy boots beyond their playing prime.</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/ea80c894f5c3d4f86886/image" />
     <episode-num system="SxxExx">S2026E47</episode-num>
@@ -11176,8 +11103,8 @@ prizes for some lucky contestants.</desc>
   </programme>
   <programme start="20261220063000 +0000" stop="20261220070000 +0000" channel="mjh-abc-news">
     <title>The Regions</title>
-    <sub-title>Best Of 2026</sub-title>
-    <desc>This summer, Amy Culpitt takes a look back at some of the ABC's best regional stories from 2026 - bringing you what's going on in the outback, remote, rural and country towns as well as major regional and provincial cities.</desc>
+    <sub-title>Summer Series (Part 1)</sub-title>
+    <desc>A push to grow more coffee beans in our own backyard, the unbreakable bond between farmers and their dogs forged over a lifetime on the land, and we meet the players still strapping on footy boots beyond their playing prime.</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/ea80c894f5c3d4f86886/image" />
     <episode-num system="SxxExx">S2026E47</episode-num>
@@ -11243,7 +11170,7 @@ prizes for some lucky contestants.</desc>
   <programme start="20261220093000 +0000" stop="20261220100000 +0000" channel="mjh-abc-news">
     <title>If You're Listening</title>
     <sub-title>The Year Trump Escaped The Zoo</sub-title>
-    <desc>In his first term, Donald Trump felt like a tiger trapped in a zoo, caged by generals, courts and his cabinet. In his second, he fired the zookeepers and ran wild. Now rather than a predator he looks like a cornered animal.</desc>
+    <desc>Trump spent his first term caged by zookeepers. In his second, he escaped into the jungle. and it's been kinda messy: a Venezuela raid, a backfiring Iran war, a blockade, soaring prices and a midterm landslide loss. (Final)</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/ae3c131d1596774bfb45/image" />
     <episode-num system="SxxExx">S2026E52</episode-num>
@@ -11302,8 +11229,8 @@ prizes for some lucky contestants.</desc>
   </programme>
   <programme start="20261220123000 +0000" stop="20261220130000 +0000" channel="mjh-abc-news">
     <title>The Regions</title>
-    <sub-title>Best Of 2026</sub-title>
-    <desc>This summer, Amy Culpitt takes a look back at some of the ABC's best regional stories from 2026 - bringing you what's going on in the outback, remote, rural and country towns as well as major regional and provincial cities.</desc>
+    <sub-title>Summer Series (Part 1)</sub-title>
+    <desc>A push to grow more coffee beans in our own backyard, the unbreakable bond between farmers and their dogs forged over a lifetime on the land, and we meet the players still strapping on footy boots beyond their playing prime.</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/ea80c894f5c3d4f86886/image" />
     <episode-num system="SxxExx">S2026E47</episode-num>
@@ -11443,8 +11370,8 @@ prizes for some lucky contestants.</desc>
   </programme>
   <programme start="20261220173000 +0000" stop="20261220180000 +0000" channel="mjh-abc-news">
     <title>The Regions</title>
-    <sub-title>Best Of 2026</sub-title>
-    <desc>This summer, Amy Culpitt takes a look back at some of the ABC's best regional stories from 2026 - bringing you what's going on in the outback, remote, rural and country towns as well as major regional and provincial cities.</desc>
+    <sub-title>Summer Series (Part 1)</sub-title>
+    <desc>A push to grow more coffee beans in our own backyard, the unbreakable bond between farmers and their dogs forged over a lifetime on the land, and we meet the players still strapping on footy boots beyond their playing prime.</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/ea80c894f5c3d4f86886/image" />
     <episode-num system="SxxExx">S2026E47</episode-num>
@@ -11546,8 +11473,8 @@ prizes for some lucky contestants.</desc>
   </programme>
   <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="mjh-abc-news">
     <title>The Regions</title>
-    <sub-title>Best Of 2026</sub-title>
-    <desc>This summer, Amy Culpitt takes a look back at some of the ABC's best regional stories from 2026 - bringing you what's going on in the outback, remote, rural and country towns as well as major regional and provincial cities.</desc>
+    <sub-title>Summer Series (Part 1)</sub-title>
+    <desc>A push to grow more coffee beans in our own backyard, the unbreakable bond between farmers and their dogs forged over a lifetime on the land, and we meet the players still strapping on footy boots beyond their playing prime.</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/ea80c894f5c3d4f86886/image" />
     <episode-num system="SxxExx">S2026E47</episode-num>
@@ -11761,8 +11688,8 @@ prizes for some lucky contestants.</desc>
   </programme>
   <programme start="20261221153000 +0000" stop="20261221160000 +0000" channel="mjh-abc-news">
     <title>The Regions</title>
-    <sub-title>Best Of 2026</sub-title>
-    <desc>This summer, Amy Culpitt takes a look back at some of the ABC's best regional stories from 2026 - bringing you what's going on in the outback, remote, rural and country towns as well as major regional and provincial cities.</desc>
+    <sub-title>Summer Series (Part 1)</sub-title>
+    <desc>A push to grow more coffee beans in our own backyard, the unbreakable bond between farmers and their dogs forged over a lifetime on the land, and we meet the players still strapping on footy boots beyond their playing prime.</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/ea80c894f5c3d4f86886/image" />
     <episode-num system="SxxExx">S2026E47</episode-num>
@@ -11907,8 +11834,8 @@ prizes for some lucky contestants.</desc>
   </programme>
   <programme start="20261222033000 +0000" stop="20261222040000 +0000" channel="mjh-abc-news">
     <title>The Regions</title>
-    <sub-title>Best Of 2026</sub-title>
-    <desc>This summer, Amy Culpitt takes a look back at some of the ABC's best regional stories from 2026 - bringing you what's going on in the outback, remote, rural and country towns as well as major regional and provincial cities.</desc>
+    <sub-title>Summer Series (Part 2)</sub-title>
+    <desc>We look at the impact higher fuel costs and visa concerns have had on outback tourism, the growing demand for alternative milks but would you try camel milk on your cereal? Plus the golf gathering where clothing is optional.</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/ea80c894f5c3d4f86886/image" />
     <episode-num system="SxxExx">S2026E48</episode-num>
@@ -12269,8 +12196,8 @@ prizes for some lucky contestants.</desc>
   </programme>
   <programme start="20261223033000 +0000" stop="20261223040000 +0000" channel="mjh-abc-news">
     <title>The Regions</title>
-    <sub-title>Best Of 2026</sub-title>
-    <desc>This summer, Amy Culpitt takes a look back at some of the ABC's best regional stories from 2026 - bringing you what's going on in the outback, remote, rural and country towns as well as major regional and provincial cities.</desc>
+    <sub-title>Summer Series (Part 3)</sub-title>
+    <desc>The changing landscape of agriculture and the small towns turning to new lifelines, the breathtaking wildflowers that bloom only a few weeks each year, and we catch up with some cowboy kids. Presented by Amy Culpitt.</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/ea80c894f5c3d4f86886/image" />
     <episode-num system="SxxExx">S2026E49</episode-num>
