@@ -31,19 +31,6 @@
     <lcn>24</lcn>
     <icon src="https://i.mjh.nz/.images/abc-news.png" />
   </channel>
-  <programme start="20261225084000 +0000" stop="20261225104000 +0000" channel="mjh-abc-act">
-    <title>The Royal Variety Performance</title>
-    <sub-title>The Royal Variety Performance 2025</sub-title>
-    <desc>Jason Manford hosts a star-studded night of entertainment in the presence of Their Majesties King Charles and Queen Camilla. Features Idina Menzel, James Blunt, Vanessa Williams, Steps, Andrea Bocelli, Phil Wang and more.</desc>
-    <category>Music</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/5ca9c67c7dff0de7bcb6/image" />
-    <episode-num system="SxxExx">S2026E1225</episode-num>
-    <episode-num system="xmltv_ns">2025.1224.</episode-num>
-    <episode-num system="original-air-date">2026-12-25</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
   <programme start="20261225104000 +0000" stop="20261225111000 +0000" channel="mjh-abc-act">
     <title>Hard Quiz Battle of the Networks 2026</title>
     <desc>The Battle of the Networks returns as big-time small-screen stars Sam Mac, Lisa Millar, Leila McKinnon and Grant Denyer take to the podiums to face the facts for their home channel's honour. It's must-see TV!</desc>
@@ -2024,16 +2011,6 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261225083000 +0000" stop="20261225103000 +0000" channel="mjh-channel-9-nsw">
-    <title>NBL</title>
-    <sub-title>Sydney Kings v Illawarra Hawks</sub-title>
-    <desc>On tonight's NBL, Sydney Kings take on the Illawarra Hawks live from Qudos Bank Arena. Tip off at 7:36PM AEDT.</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/09b1e2c98bfea83b7719/image" />
-    <episode-num system="SxxExx">S2026E27</episode-num>
-    <episode-num system="xmltv_ns">2025.26.</episode-num>
-    <episode-num system="original-air-date">2026-12-25</episode-num>
-  </programme>
   <programme start="20261225103000 +0000" stop="20261225123300 +0000" channel="mjh-channel-9-nsw">
     <title>National Lampoon's Christmas Vacation</title>
     <desc>The Griswold family's plans for a big family Christmas predictably turn into a big disaster.</desc>
@@ -2056,13 +2033,26 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261225124300 +0000" stop="20261225145400 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261225124300 +0000" stop="20261225144200 +0000" channel="mjh-channel-9-nsw">
     <title>The Jazz Singer</title>
     <desc>A remake of the classic 1927 picture about a young man in the fifth generation of Jewish cantors who decides his real love is to sing his own songs. (Neil Diamond, Laurence Olivier, Lucie Arnaz)</desc>
     <category>Drama</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/c6826c0d71da9f243248/image" />
     <rating>
       <value>G</value>
+    </rating>
+  </programme>
+  <programme start="20261225144200 +0000" stop="20261225145400 +0000" channel="mjh-channel-9-nsw">
+    <title>Explore TV</title>
+    <sub-title>Queenstown Amisfield Winery</sub-title>
+    <desc>Journey with Trevor and friends as they explore New Zealand's top experiences and food destinations.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/af4cbfb9f96f07e5fb30/image" />
+    <episode-num system="SxxExx">S02E19</episode-num>
+    <episode-num system="xmltv_ns">1.18.</episode-num>
+    <episode-num system="original-air-date">2026-12-25</episode-num>
+    <rating>
+      <value>PG</value>
     </rating>
   </programme>
   <programme start="20261225145400 +0000" stop="20261225152300 +0000" channel="mjh-channel-9-nsw">
@@ -2117,7 +2107,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261225164800 +0000" stop="20261225173300 +0000" channel="mjh-channel-9-nsw">
+  <programme start="20261225164800 +0000" stop="20261225171900 +0000" channel="mjh-channel-9-nsw">
     <title>Skippy</title>
     <sub-title>The Poachers</sub-title>
     <desc>Skippy sounds the alarm when three men try to steal some Koalas from the Waratah National Park for Dr. Stark's private zoo.</desc>
@@ -2128,6 +2118,19 @@
     <episode-num system="original-air-date">2026-12-25</episode-num>
     <rating>
       <value>G</value>
+    </rating>
+  </programme>
+  <programme start="20261225171900 +0000" stop="20261225173300 +0000" channel="mjh-channel-9-nsw">
+    <title>Explore TV</title>
+    <sub-title>Treetop Estate</sub-title>
+    <desc>Presenter Trevor Cochrane journeys along the Nile through Egypt before continuing into Jordan. From Cairo, Giza and Luxor to the Dead Sea and Petra, the five-part travel series explores monumental temples, tombs and vibrant communities.</desc>
+    <category>Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/af4cbfb9f96f07e5fb30/image" />
+    <episode-num system="SxxExx">S02E20</episode-num>
+    <episode-num system="xmltv_ns">1.19.</episode-num>
+    <episode-num system="original-air-date">2026-12-25</episode-num>
+    <rating>
+      <value>PG</value>
     </rating>
   </programme>
   <programme start="20261225173300 +0000" stop="20261225180200 +0000" channel="mjh-channel-9-nsw">
@@ -3106,7 +3109,7 @@
   </programme>
   <programme start="20261229010000 +0000" stop="20261229020000 +0000" channel="mjh-channel-9-nsw">
     <title>Croc Country</title>
-    <sub-title>Episode 5 of Season 1</sub-title>
+    <sub-title>Episode 5</sub-title>
     <desc>Jesse travels south and discovers first-hand the problems cane farmers face working in croc country. He reunites with an old mate and gets up close with the predators in one of the east coast's most densely populated croc rivers.</desc>
     <category>Special Interest</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/751797c0186dfc45429b/image" />
@@ -3916,19 +3919,6 @@
     <episode-num system="original-air-date">2026-12-31</episode-num>
     <rating>
       <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261225083305 +0000" stop="20261225091500 +0000" channel="mjh-seven-syd">
-    <title>Mrs. Brown's Boys</title>
-    <sub-title>Mammy's Bottles</sub-title>
-    <desc>Mrs Brown rediscovers the meaning of family as she gathers those closest to her together for a festive photo.</desc>
-    <category>Comedy</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/4294d90ea141503b1b8a/image" />
-    <episode-num system="SxxExx">S05E701</episode-num>
-    <episode-num system="xmltv_ns">4.700.</episode-num>
-    <episode-num system="original-air-date">2026-12-25</episode-num>
-    <rating>
-      <value>M</value>
     </rating>
   </programme>
   <programme start="20261225091500 +0000" stop="20261225120540 +0000" channel="mjh-seven-syd">
@@ -5053,7 +5043,7 @@
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261230125455 +0000" stop="20261230135455 +0000" channel="mjh-seven-syd">
+  <programme start="20261230125455 +0000" stop="20261230135435 +0000" channel="mjh-seven-syd">
     <title>Riviera</title>
     <sub-title>Water And Fire</sub-title>
     <desc>With Irina gravely ill, Georgina sees the terrible damage that her lies and actions have caused the family. Adriana reels with guilt and runs to the Elthams, while Christos begins to piece together the jigsaw puzzle of Georgina's lies.</desc>
@@ -5066,7 +5056,7 @@
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261230135455 +0000" stop="20261230142645 +0000" channel="mjh-seven-syd">
+  <programme start="20261230135435 +0000" stop="20261230142625 +0000" channel="mjh-seven-syd">
     <title>Emergency Call</title>
     <sub-title>Episode 3 of Season 1</sub-title>
     <desc>Call taker Luke starts his shift at ESTA 000's ambulance call centre with a call from a frantic mother, who has tripped and dropped her young baby.</desc>
@@ -5079,7 +5069,7 @@
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261230142645 +0000" stop="20261230150000 +0000" channel="mjh-seven-syd">
+  <programme start="20261230142625 +0000" stop="20261230150000 +0000" channel="mjh-seven-syd">
     <title>Harry's Practice</title>
     <sub-title>Episode 75 of Season 1</sub-title>
     <desc>Join Dr Harry Cooper and Dr Katrina Warren for everything you need to know about animals.</desc>
@@ -5213,7 +5203,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261231024205 +0000" stop="20261231025955 +0000" channel="mjh-seven-syd">
+  <programme start="20261231024205 +0000" stop="20261231025950 +0000" channel="mjh-seven-syd">
     <title>Motorbike Cops</title>
     <sub-title>Episode 8</sub-title>
     <desc>The bike cops assist the local police with the apprehension of three suspect home invaders. An old-timer is pulled over for speeding in a school zone, and the drivers in the construction zone just don't get the message.</desc>
@@ -5226,7 +5216,7 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261231025955 +0000" stop="20261231040110 +0000" channel="mjh-seven-syd">
+  <programme start="20261231025950 +0000" stop="20261231040100 +0000" channel="mjh-seven-syd">
     <title>Bridge Of Lies</title>
     <sub-title>Episode 24 of Season 2</sub-title>
     <desc>Teams of contestants must be on their toes and keep their eye on the prize as they attempt to cross a bridge made of stepping stones, stepping on the truths and avoiding the lies. Hosted by Ross Kemp</desc>
@@ -5239,7 +5229,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261231040110 +0000" stop="20261231050000 +0000" channel="mjh-seven-syd">
+  <programme start="20261231040100 +0000" stop="20261231050000 +0000" channel="mjh-seven-syd">
     <title>The Chase</title>
     <sub-title>Episode 52 of Season 13</sub-title>
     <desc>Four contestants go into battle against the Chaser as they try to win thousands of pounds. However, standing in the way is their common enemy, the Chaser, one of the finest quiz brains in the UK.</desc>
@@ -5409,13 +5399,13 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261225083000 +0000" stop="20261225110000 +0000" channel="mjh-10-nsw">
+  <programme start="20261225083116 +0000" stop="20261225110720 +0000" channel="mjh-10-nsw">
     <title>Fantastic Beasts And Where To Find Them</title>
     <desc>When Newt Scamander, a magizoologist, arrives in New York, several magical beasts escape from his magically expanded suitcase. Newt must find the missing creatures before they cause trouble. (Eddie Redmayne, Colin Farrell)</desc>
     <category>Drama</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/9e3f9ee87a66ddbf1780/image" />
   </programme>
-  <programme start="20261225110000 +0000" stop="20261225131500 +0000" channel="mjh-10-nsw">
+  <programme start="20261225110720 +0000" stop="20261225132133 +0000" channel="mjh-10-nsw">
     <title>The King's Speech</title>
     <desc>Based on the true story of King George VI, THE KING'S SPEECH follows the Royal Monarc''s quest to find his voice.</desc>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/5c147bcb5ddd5bf88a19/image" />
@@ -5423,7 +5413,7 @@
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20261225131500 +0000" stop="20261225143000 +0000" channel="mjh-10-nsw">
+  <programme start="20261225132133 +0000" stop="20261225143000 +0000" channel="mjh-10-nsw">
     <title>The Graham Norton Show</title>
     <sub-title>Dwayne "The Rock" Johnson, Kevin Hart, Jack Black, Suranne Jones</sub-title>
     <desc>Together on Graham's sofa tonight: Dwayne The Rock Johnson, Kevin Hart and Jack Black talk about their new film 'Jumanji: Open World'. Also joining is Suranne Jones, with music from The Pretty Reckless.</desc>
@@ -5433,7 +5423,7 @@
     <episode-num system="xmltv_ns">33.12.</episode-num>
     <episode-num system="original-air-date">2026-12-25</episode-num>
   </programme>
-  <programme start="20261225143000 +0000" stop="20261225150000 +0000" channel="mjh-10-nsw">
+  <programme start="20261225143000 +0000" stop="20261225145758 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 2 of Season 2019</sub-title>
     <desc>Synopsis</desc>
@@ -5443,7 +5433,7 @@
     <episode-num system="xmltv_ns">2018.1.</episode-num>
     <episode-num system="original-air-date">2026-12-25</episode-num>
   </programme>
-  <programme start="20261225150000 +0000" stop="20261225153000 +0000" channel="mjh-10-nsw">
+  <programme start="20261225145758 +0000" stop="20261225152703 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 149 of Season 2019</sub-title>
     <desc>A show that offers a variety of product demonstrations and great deals for consumers looking to buy them.</desc>
@@ -5453,7 +5443,7 @@
     <episode-num system="xmltv_ns">2018.148.</episode-num>
     <episode-num system="original-air-date">2026-12-25</episode-num>
   </programme>
-  <programme start="20261225153000 +0000" stop="20261225160000 +0000" channel="mjh-10-nsw">
+  <programme start="20261225152703 +0000" stop="20261225160458 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 150 of Season 2019</sub-title>
     <desc>A show that offers a variety of product demonstrations and great deals for consumers looking to buy them.</desc>
@@ -5463,7 +5453,7 @@
     <episode-num system="xmltv_ns">2018.149.</episode-num>
     <episode-num system="original-air-date">2026-12-25</episode-num>
   </programme>
-  <programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="mjh-10-nsw">
+  <programme start="20261225160458 +0000" stop="20261225163403 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 151 of Season 2019</sub-title>
     <desc>A show that offers a variety of product demonstrations and great deals for consumers looking to buy them.</desc>
@@ -5473,7 +5463,7 @@
     <episode-num system="xmltv_ns">2018.150.</episode-num>
     <episode-num system="original-air-date">2026-12-25</episode-num>
   </programme>
-  <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="mjh-10-nsw">
+  <programme start="20261225163403 +0000" stop="20261225170308 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 152 of Season 2019</sub-title>
     <desc>A show that offers a variety of product demonstrations and great deals for consumers looking to buy them.</desc>
@@ -5483,7 +5473,7 @@
     <episode-num system="xmltv_ns">2018.151.</episode-num>
     <episode-num system="original-air-date">2026-12-25</episode-num>
   </programme>
-  <programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="mjh-10-nsw">
+  <programme start="20261225170308 +0000" stop="20261225173243 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 153 of Season 2019</sub-title>
     <desc>A show that offers a variety of product demonstrations and great deals for consumers looking to buy them.</desc>
@@ -5493,7 +5483,7 @@
     <episode-num system="xmltv_ns">2018.152.</episode-num>
     <episode-num system="original-air-date">2026-12-25</episode-num>
   </programme>
-  <programme start="20261225173000 +0000" stop="20261225180000 +0000" channel="mjh-10-nsw">
+  <programme start="20261225173243 +0000" stop="20261225180148 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 154 of Season 2019</sub-title>
     <desc>A show that offers a variety of product demonstrations and great deals for consumers looking to buy them.</desc>
@@ -5503,7 +5493,7 @@
     <episode-num system="xmltv_ns">2018.153.</episode-num>
     <episode-num system="original-air-date">2026-12-25</episode-num>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="mjh-10-nsw">
+  <programme start="20261225180148 +0000" stop="20261225183100 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 155 of Season 2019</sub-title>
     <desc>A show that offers a variety of product demonstrations and great deals for consumers looking to buy them.</desc>
@@ -5513,7 +5503,7 @@
     <episode-num system="xmltv_ns">2018.154.</episode-num>
     <episode-num system="original-air-date">2026-12-25</episode-num>
   </programme>
-  <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="mjh-10-nsw">
+  <programme start="20261225183100 +0000" stop="20261225190000 +0000" channel="mjh-10-nsw">
     <title>Home Shopping</title>
     <sub-title>Episode 156 of Season 2019</sub-title>
     <desc>A show that offers a variety of product demonstrations and great deals for consumers looking to buy them.</desc>
@@ -7938,12 +7928,6 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261225083000 +0000" stop="20261225103000 +0000" channel="mjh-sbs-sbst">
-    <title>Andrea Bocelli: Because I Believe</title>
-    <desc>Andrea Bocelli tells his life story in his own words. This intimate portrait follows the acclaimed tenor's journey from childhood blindness to global fame, celebrating his music, family and passion.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/7c2c2dee5bd3ea183ac9/image" />
-  </programme>
   <programme start="20261225103000 +0000" stop="20261225121000 +0000" channel="mjh-sbs-sbst">
     <title>The Big Fat Quiz Of Telly</title>
     <desc>Who shot Mr Burns in The Simpsons? What are the nicknames of The Chasers? What's "The Peppa Effect"? And how was Diane killed off in The Traitors? All these questions and more will be answered.</desc>
@@ -10339,7 +10323,7 @@
     <title>Dinner for One</title>
     <desc>The annual screening of this perennial favourite. Dinner for One revolves around the aged Miss Sophy who celebrates her 90th birthday with her best friends, all of whom are actually dead.</desc>
     <category>Comedy</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/b721d6a120571cf88523/image" />
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/82c684e05252662be7c9/image" />
     <rating>
       <value>G</value>
     </rating>
@@ -10564,46 +10548,6 @@
     <rating>
       <value>G</value>
     </rating>
-  </programme>
-  <programme start="20261225090000 +0000" stop="20261225093000 +0000" channel="mjh-abc-news">
-    <title>ABC News Tonight</title>
-    <sub-title>Friday 25 December 2026</sub-title>
-    <desc>Jeremy Fernandez presents a national edition of ABC News on Christmas Day, bringing you the day's top stories and the latest news from across Australia and around the globe.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/db0c8d1879ce6b3eaf6e/image" />
-    <episode-num system="SxxExx">S2026E257</episode-num>
-    <episode-num system="xmltv_ns">2025.256.</episode-num>
-    <episode-num system="original-air-date">2026-12-25</episode-num>
-  </programme>
-  <programme start="20261225093000 +0000" stop="20261225100100 +0000" channel="mjh-abc-news">
-    <title>Australian Story</title>
-    <sub-title>Child's Play - Play School turns 60</sub-title>
-    <desc>Play School is celebrating 60 years on air, but what's the secret to its enduring success? With rare behind-the-scenes access, Australian Story examines its creative process with insights from past and present cast and crew.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/4eaed7ff57a97b6a8cf9/image" />
-    <episode-num system="SxxExx">S2026E19</episode-num>
-    <episode-num system="xmltv_ns">2025.18.</episode-num>
-    <episode-num system="original-air-date">2026-12-25</episode-num>
-  </programme>
-  <programme start="20261225100100 +0000" stop="20261225102900 +0000" channel="mjh-abc-news">
-    <title>ABC News Summer</title>
-    <sub-title>Friday 25 December 2026</sub-title>
-    <desc>Girish Sawlani brings you the latest from ABC News, following today's top stories and coverage of events as they unfold. Plus original reporting, analysis and updated news, sport and weather you need on Christmas Night.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/a32e6c1337f2a6ca8188/image" />
-    <episode-num system="SxxExx">S2026E37</episode-num>
-    <episode-num system="xmltv_ns">2025.36.</episode-num>
-    <episode-num system="original-air-date">2026-12-25</episode-num>
-  </programme>
-  <programme start="20261225102900 +0000" stop="20261225110000 +0000" channel="mjh-abc-news">
-    <title>Foreign Correspondent</title>
-    <sub-title>China's EV Revolution</sub-title>
-    <desc>In China an electric revolution is taking place. Across the country, electric cars we might consider luxury are now standard issue. China invested billions to produce smarter and cheaper EVs, dominating the global market.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/a6bfbc2e30ea63bbedd8/image" />
-    <episode-num system="SxxExx">S2026E12</episode-num>
-    <episode-num system="xmltv_ns">2025.11.</episode-num>
-    <episode-num system="original-air-date">2026-12-25</episode-num>
   </programme>
   <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="mjh-abc-news">
     <title>ABC News On Christmas Day</title>
